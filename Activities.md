@@ -4,7 +4,7 @@
 * Password recovery S
 * Role-based access (user vs. administrator) M
 * Profile management (personal info, loan history) S
-* Search books by title, author, category, or ISBN M
+* Search books by title, author, category M
 * Real-time availability status (available, borrowed, reserved) M
 * Book detail view (description, location, copies available) S
 * Request a loan (self-service checkout) M
