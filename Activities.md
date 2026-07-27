@@ -1,5 +1,6 @@
 
 <img width="1296" height="642" alt="image_2026-07-21_115028244" src="https://github.com/user-attachments/assets/febefee1-a6c2-4ed9-9388-078fcfa4879f" />
+
 # Requisites Priorization
 * User registration (students, faculty, staff) M
 * Login / logout M
