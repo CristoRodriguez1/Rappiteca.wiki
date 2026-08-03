@@ -30,7 +30,7 @@
 
 | Member| What did I do this week? | What problems did I have? | What will be done next week? |
 |---|---|---|---|
-| **Emanuell Torres Lopez** | | | |
+| **Emanuell Torres Lopez** |This week I worked on and completed requirements 1 and 2 of the project. I also worked on Deliverable 1 | I had an issue with the static folder in the catalog and accounts apps, where the styles got mixed up. I solved it by placing the app name inside each app's static folder | Next week I will help add more requirements to the backlog and provide support on Sprint 1 |
 | **Juan Camilo Rios Rodriguez** | | | |
 | **Cristobal Rodriguez Rojas** | | | |
 | **Carlos Manuel Ochoa Cifuentes** | | | |
