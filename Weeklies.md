@@ -5,11 +5,11 @@
 * What will be done next week?
 </details>
 
-# Weekly 2
- 
 <details>
 
 <summary>Weekly 2</summary>
+
+# Weekly 2
 
 | Participant | What did I do this week? | What problems did I have? | What will be done next week? |
 |---|---|---|---|
