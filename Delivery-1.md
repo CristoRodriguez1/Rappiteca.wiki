@@ -34,4 +34,11 @@ Rappiteca provides the following main functions:
 
 ## 1.3 User characteristics
 
+Rappiteca is intended for two main types of users:
+
+Library users: Users are expected to have basic computer literacy and familiarity with web applications, such as browsing websites and filling out online forms. No specialized technical knowledge is required. Users may have varying levels of experience with digital library systems, ranging from frequent users to first-time users, so the interface must be intuitive and easy to navigate without prior training.
+Administrators: Administrators are expected to have basic to intermediate computer literacy and some familiarity with library management processes (cataloging, loan policies, fine calculation). While they do not require technical/programming expertise, they are expected to be trained on how to use the system's administrative dashboard, given the greater responsibility and impact of their actions (e.g., inventory changes, fine management).
+
+Both user types are assumed to have reliable access to a computer or mobile device with an internet connection and a modern web browser.
+
 ## 1.4 Limitations
