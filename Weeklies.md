@@ -13,11 +13,25 @@
 
 # Weekly 2
 
-| Participant | What did I do this week? | What problems did I have? | What will be done next week? |
+| Member | What did I do this week? | What problems did I have? | What will be done next week? |
 |---|---|---|---|
 | **Emanuell Torres Lopez** | This week I added the requirements to the wiki and organized them by priority. I also set up the wiki structure by creating the Meetings and Activities tabs. | No major complications. The only challenge was that organizing the requirements by priority took a bit of time. | Next week I will begin working on Sprint 1. |
 | **Juan Camilo Rios Rodriguez** | This week, the team and I discussed the requirements for the wiki. We also worked together to define the initial functional requirements and divided the workload among each team members. | There were no major issues. The only task that took longer than expected was assigning the work, as we had to consider the different skills and areas of expertise of each team member. | Next week, the team will begin working on Sprint 1. |
 | **Cristobal Rodriguez Rojas** | This week, the team and I discussed the requirements for the wiki and worked together to define the initial functional requirements, dividing the workload among each team member. I also created the project repository and put together the backlog with the prioritized requirements. | There were no major complications. The only thing was that we left team communication until the last minute, which cost us a bit of time. | Next week, the team will begin working on Sprint 1. |
 | **Carlos Manuel Ochoa Cifuentes** | This week, I supported task prioritization, and reviewed the wiki structure to ensure the information was clear and well organized. | I did not have any major issues. The main challenge was reviewing and validating the requirements to ensure they were clear and properly prioritized. | Next week, the team will begin working on Sprint 1. |
+ 
+</details>
+
+<details>
+
+# Weekly 3
+
+<summary>Weekly 3</summary>
+| Participant | What did I do this week? | What problems did I have? | What will be done next week? |
+|---|---|---|---|
+| **Emanuell Torres Lopez** | | | |
+| **Juan Camilo Rios Rodriguez** | | | |
+| **Cristobal Rodriguez Rojas** | | | |
+| **Carlos Manuel Ochoa Cifuentes** | | | |
  
 </details>
