@@ -70,15 +70,68 @@ k) Physical/mental considerations: Not applicable beyond standard usability and 
 
 # 2. Specific requirements
 
-Requirements are written using EARS syntax (Easy Approach to Requirements Syntax): each statement follows a fixed pattern (THE system SHALL..., IF... THEN THE system SHALL..., WHILE... THE system SHALL..., AFTER... THE system SHALL...) so that every requirement is unambiguous, singular, and verifiable, per the characteristics defined for this specification.
+Requirements are written using EARS syntax (Easy Approach to Requirements Syntax): each statement follows a fixed pattern (`THE system SHALL...`, `IF... THEN THE system SHALL...`, `WHILE... THE system SHALL...`, `AFTER... THE system SHALL...`) so that every requirement is unambiguous, singular, and verifiable, per the characteristics defined for this specification.
 
-Priority follows MoSCoW: Must, Should, Could, Won't (this iteration).
+Priority follows MoSCoW: **Must**, **Should**, **Could**, **Won't**.
+
+---
 
 ## 2.1. Functions
 
+| ID | Requirement (exact wording) | Priority |
+|---|---|---|
+| FR-01 | THE system SHALL allow a user to register using name, institutional email, and password. | Must |
+| FR-02 | THE system SHALL allow a user to log in using institutional email and password. | Must |
+| FR-03 | IF a user enters incorrect credentials during login THEN THE system SHALL display an authentication error message. | Must |
+| FR-04 | THE system SHALL allow an administrator to log in using administrator credentials. | Must |
+| FR-05 | THE system SHALL allow a user to log out. | Must |
+| FR-06 | THE system SHALL allow a user to recover access to their account through a password recovery process. | Should |
+| FR-07 | THE system SHALL allow a user to view their registered personal information. | Should |
+| FR-08 | THE system SHALL allow an administrator to register a new book in the inventory, including title, author, category, and ISBN. | Must |
+| FR-09 | THE system SHALL allow an administrator to remove a book from the inventory. | Must |
+| FR-10 | THE system SHALL allow an administrator to edit the information of an existing book. | Must |
+| FR-11 | THE system SHALL allow an administrator to import a book catalog from an external file. | Won't |
+| FR-12 | THE system SHALL allow a user to search for books by title, author, category, or ISBN. | Must |
+| FR-13 | THE system SHALL display each book's availability status (available, borrowed, or reserved) in real time. | Must |
+| FR-14 | THE system SHALL display a book's description, location, and number of available copies. | Must |
+| FR-15 | THE system SHALL provide the user with the ability to filter and sort search results. | Should |
+| FR-16 | THE system COULD display a book's cover image. | Could |
+| FR-17 | WHILE a book is available THE system SHALL allow a user to request a loan for that book. | Must |
+| FR-18 | THE system SHALL allow a user to register the return of a book without administrator involvement. | Must |
+| FR-19 | WHILE a loan is active THE system SHALL allow a user to renew that loan. | Must |
+| FR-20 | THE system SHALL display a user's active loans and corresponding due dates. | Must |
+| FR-21 | THE system SHALL allow an administrator to identify which user currently holds a given book. | Must |
+| FR-22 | WHILE a book is unavailable THE system SHALL allow a user to reserve that book. | Should |
+| FR-23 | WHILE a reservation is active THE system SHALL allow a user to cancel that reservation. | Should |
+| FR-24 | THE system SHALL display a user's loan history. | Should |
+| FR-25 | THE system COULD allow multiple users to register on a waitlist for a reserved book. | Could |
+| FR-26 | THE system SHALL notify a user before a loan's due date. | Must |
+| FR-27 | IF a loan becomes overdue THEN THE system SHALL notify the corresponding user. | Should |
+| FR-28 | AFTER a reserved book becomes available THE system SHALL notify the corresponding user. | Should |
+| FR-29 | AFTER a fine is applied to a user's account THE system SHALL notify that user. | Should |
+| FR-30 | IF a loan is overdue THEN THE system SHALL calculate a fine for that loan. | Should |
+| FR-31 | AFTER a fine is calculated THE system SHALL apply the fine to the corresponding user's account. | Should |
+| FR-32 | THE system SHALL display the payment status of a user's fines. | Should |
+| FR-33 | THE system SHALL allow an administrator to register the payment of a fine. | Should |
+| FR-34 | THE system SHALL allow an administrator to view a user's profile. | Should |
+| FR-35 | THE system SHALL allow an administrator to edit a user's profile. | Should |
+| FR-36 | AFTER an administrator performs an action THE system COULD log that action, recording the administrator, the action, and a timestamp. | Could |
+| FR-37 | THE system SHALL generate a report of the most borrowed books over a selectable date range. | Should |
+| FR-38 | THE system SHALL generate a report of the overdue loan rate over a selectable date range. | Should |
+| FR-39 | THE system COULD generate a report of the most active users over a selectable date range. | Could |
+| FR-40 | THE system SHALL allow an administrator to register the return of a book on behalf of a user. | Should |
+
 ## 2.2. Usability requirements
 
-## 2.3. Logical database requirements
+The following requirements are derived from the Vision and Business Goals (real-time access, self-service experience, friction reduction) but were not explicitly stated by the stakeholder as numbered requirements. They are proposed here as a starting point and **should be confirmed or adjusted with the team/client** before being finalized — particularly the numeric thresholds (load time, response time), which are placeholders based on common practice for this type of application.
+
+| ID | Requirement |
+|---|---|
+| US-01 | THE web application SHALL maintain a consistent visual structure across all pages, using the same style and color palette. |
+| US-02 | THE web application SHALL load within 3 seconds on a stable internet connection. |
+| US-03 | THE web application SHALL display feedback confirming that an action (e.g., loan request, return, reservation) completed successfully. |
+| US-04 | THE web application SHALL display a clear and specific error message when an action cannot be completed. |
+| US-05 | THE web application SHALL complete a book loan or return request within 3 seconds under normal load conditions. |
 
 # 3. Video
 </details>
