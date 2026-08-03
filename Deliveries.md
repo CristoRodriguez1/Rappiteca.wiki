@@ -123,8 +123,6 @@ Priority follows MoSCoW: **Must**, **Should**, **Could**, **Won't**.
 
 ## 2.2. Usability requirements
 
-The following requirements are derived from the Vision and Business Goals (real-time access, self-service experience, friction reduction) but were not explicitly stated by the stakeholder as numbered requirements. They are proposed here as a starting point and **should be confirmed or adjusted with the team/client** before being finalized — particularly the numeric thresholds (load time, response time), which are placeholders based on common practice for this type of application.
-
 | ID | Requirement |
 |---|---|
 | US-01 | THE web application SHALL maintain a consistent visual structure across all pages, using the same style and color palette. |
@@ -132,6 +130,27 @@ The following requirements are derived from the Vision and Business Goals (real-
 | US-03 | THE web application SHALL display feedback confirming that an action (e.g., loan request, return, reservation) completed successfully. |
 | US-04 | THE web application SHALL display a clear and specific error message when an action cannot be completed. |
 | US-05 | THE web application SHALL complete a book loan or return request within 3 seconds under normal load conditions. |
+| US-06 | THE web application SHALL allow a first-time user to complete a book search without external assistance or a help guide. |
+| US-07 | THE web application SHALL allow a returning user to complete a loan renewal in no more than 3 steps (clicks/taps) from the active loans view. |
+| US-08 | THE web application SHALL achieve a minimum average user satisfaction score of 4 out of 5 in post-release usability surveys. |
+
+---
+## 2.3 Logical Database Requirements
+
+Stack: Django (Python) with MongoDB. The following requirements are derived from the entities implied by the Functional Requirements in Section 2.1 (User, Book, Loan, Reservation, Fine, AuditLog)
+
+| ID | Requirement |
+|---|---|
+| LDR-01 | A `User` document shall store name, institutional email, password hash, and role (`user` or `admin`). |
+| LDR-02 | A `Book` document shall store title, author, category, ISBN, description, location, total copies, and available copies. |
+| LDR-03 | A `Loan` document shall reference exactly one `User` (via `user_id`) and one `Book` (via `book_id`). |
+| LDR-04 | `Book.isbn` shall be unique and indexed. |
+| LDR-05 | A user may hold at most one active `Loan` per book (unique constraint on the combination of `user_id`, `book_id`, and `status = active`). |
+| LDR-06 | `Book.copies_available` shall be indexed, since availability status is queried on every search and every book detail view. |
+| LDR-07 | Only administrators shall have write access to the `Book` collection; regular users shall have read-only access. |
+| LDR-08 | Only the owning user or an administrator shall have read access to a given user's `Loan` and `Fine` documents. |
+| LDR-09 | `Loan` documents shall be retained indefinitely to preserve loan history, as required by FR-24. |
+| LDR-10 | `AuditLog` documents shall be retained for a minimum of 90 days, consistent with FR-36. |
 
 # 3. Video
 </details>
