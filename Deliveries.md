@@ -1,4 +1,6 @@
 <details>
+<summary>Delivery 1</summary>
+
 # 1. Introduction
 
 ## 1.1 Product perspective
