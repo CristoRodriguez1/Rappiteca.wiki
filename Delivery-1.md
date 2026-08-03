@@ -64,3 +64,13 @@ i) Criticality of the application: Rappiteca is not a safety-critical or life-cr
 j) Safety and security considerations: The system shall protect user account information (e.g., passwords) and restrict access to sensitive administrative functions through role-based authentication.
 
 k) Physical/mental considerations: Not applicable beyond standard usability and accessibility good practices.
+
+# 2. Specific requirements
+
+## 2.1. Functions
+
+## 2.2. Usability requirements
+
+## 2.3. Logical database requirements
+
+# 3. Video
