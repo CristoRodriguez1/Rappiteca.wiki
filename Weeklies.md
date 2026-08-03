@@ -1,8 +1,10 @@
 <details>
 <summary>Questions</summary>
+
 * What did I do this week?
 * What problems did I have?
 * What will be done next week?
+
 </details>
 
 <details>
