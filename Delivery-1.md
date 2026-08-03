@@ -1,3 +1,4 @@
+<details>
 # 1. Introduction
 
 ## 1.1 Product perspective
@@ -74,3 +75,4 @@ k) Physical/mental considerations: Not applicable beyond standard usability and 
 ## 2.3. Logical database requirements
 
 # 3. Video
+</details>
