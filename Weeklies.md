@@ -27,7 +27,8 @@
 # Weekly 3
 
 <summary>Weekly 3</summary>
-| Participant | What did I do this week? | What problems did I have? | What will be done next week? |
+
+| Member| What did I do this week? | What problems did I have? | What will be done next week? |
 |---|---|---|---|
 | **Emanuell Torres Lopez** | | | |
 | **Juan Camilo Rios Rodriguez** | | | |
