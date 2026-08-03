@@ -23,6 +23,15 @@ h) Site adaptation requirements: No special site adaptation is required, as the 
 
 ## 1.2 Product functions
 
+Rappiteca provides the following main functions:
+
+* User account management: Allows users and administrators to register, log in, and manage their profile information.
+* Book catalog management: Allows users to search and browse the book catalog by title, author, category, or ID, and view real-time availability status and book details. Allows administrators to add, edit, and remove books from the inventory.
+* Loan management: Allows users to request loans, renew active loans, reserve unavailable books, cancel reservations, and view their active loans and loan history.
+* Notification management: Automatically notifies users about due dates, overdue loans, book availability (for reservations), and applicable fines, through in-app notifications.
+* Fine management: Automatically calculates and applies fines for overdue loans, and allows administrators to track payment status.
+* Loan traceability and reporting: Allows administrators to trace who currently holds each book, monitor due dates and overdue items, manage registered users, and generate reports.
+
 ## 1.3 User characteristics
 
 ## 1.4 Limitations
