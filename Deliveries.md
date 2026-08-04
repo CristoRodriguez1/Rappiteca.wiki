@@ -154,3 +154,64 @@ Stack: Django (Python) with MongoDB. The following requirements are derived from
 
 # 3. Video
 </details>https://youtu.be/NQEa0skPDaM
+## Video Transcript — Rappiteca (Deliverable 1)
+
+**Duration:** ~6 minutes
+
+---
+
+### Cristobal Rodríguez Rojas — Introduction
+
+Hi, we're the team behind Rappiteca, a project developed for Proyecto Integrador 1 at Universidad EAFIT.
+
+Let's start with the problem. Educational institutions — students, faculty, and library staff — still rely on slow, error-prone, manual processes to manage their libraries. Checking if a book is available often means walking to the library in person. Requesting a loan, renewing it, or finding out when a reserved book becomes available usually involves paper forms or waiting in line. And on the administration side, staff have to track inventory, due dates, and fines manually, which leads to delays and human error.
+
+We saw an opportunity here: what if students and library staff could manage the entire loan process — from checking availability to returning a book — in real time, from any device?
+
+---
+
+### Emanuell Torres López — Team Introduction
+
+Let me introduce the team behind Rappiteca.
+
+I'm Emanuell Torres López — I've worked on organizing our requirements and setting up our project documentation.
+Cristobal Rodríguez, who you just heard from, has led the definition of the project's backlog and repository structure.
+Juan Camilo Ríos Rodríguez has worked on defining our functional requirements and coordinating the team's workload.
+And Carlos Ochoa has supported the task of requirements prioritization and development of code.
+
+Together, we're a team of four Systems Engineering students building a real solution to a problem we've all experienced as students ourselves.
+
+---
+
+### Juan Camilo Ríos Rodríguez — Proposed Solution
+
+So, what exactly is Rappiteca?
+
+Rappiteca is a web application that lets library users check book availability in real time, request loans, renew them, and reserve titles that are currently unavailable — all without depending on in-person, paper-based procedures. Users also get automatic notifications for due dates and when a reserved book becomes available.
+
+For administrators, Rappiteca centralizes inventory control, loan and return tracking, and automatically generates reports on overdue items and catalog usage.
+
+Our value proposition is simple: we eliminate manual and paper-based processes to reduce operating costs, we increase user satisfaction through a self-service, agile experience, and we remove the friction that currently limits how many loans and reservations a library can actually process — all while building a solution that's scalable enough to be implemented across multiple institutions.
+
+---
+
+### Carlos Ochoa Cifuentes — Top 10 Functional Requirements
+
+To make this vision real, we defined and prioritized our functional requirements using the MoSCoW method. Here are our top 10 "Must-have" requirements for Rappiteca:
+
+1. User registration
+2. User login
+3. Search books by title, author, category, or ID
+4. Real-time availability status — available, borrowed, or reserved
+5. Book detail view, including description, location, and copies available
+6. Requesting a loan directly through the platform
+7. Viewing active loans and their due dates
+8. Renewing a current loan
+9. Self-service book returns
+10. Admin visibility into who currently has each book checked out
+
+These ten requirements form the core loop of Rappiteca: search, borrow, track, and return — with full visibility for both users and staff.
+
+Thanks for watching — this is Rappiteca.
+
+---
