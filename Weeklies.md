@@ -33,6 +33,6 @@
 | **Emanuell Torres Lopez** |This week I worked on and completed requirements 1 and 2 of the project. I also worked on Deliverable 1 | I had an issue with the static folder in the catalog and accounts apps, where the styles got mixed up. I solved it by placing the app name inside each app's static folder | Next week I will help add more requirements to the backlog and provide support on Sprint 1 |
 | **Juan Camilo Rios Rodriguez** | This week I worked on and further developed requirements 4, 5, and 6. I also organized Deliverable 1 and contributed a significant part of its development |I ran into several issues, particularly around the information dependencies between requirements, the main challenge was ensuring that a book that is already on loan cannot be loaned out again, as well as handling edits to the book inventory itself. I'm still working on an optimal solution for this| Next week I'll have the requirements ready along with the initial database. |
 | **Cristobal Rodriguez Rojas** | | | |
-| **Carlos Manuel Ochoa Cifuentes** | | | |
+| **Carlos Manuel Ochoa Cifuentes** | This week I worked on and advanced the assigned project requirements and contributed to the development of Deliverable 1 | I encountered some technical challenges with the integration and implementation details, but I am working on resolving them | Next week I will start requirement 7 and help with 3, 4, and 5 |
  
 </details>
