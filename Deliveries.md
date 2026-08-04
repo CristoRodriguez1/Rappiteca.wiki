@@ -1,4 +1,4 @@
-![alt](url)<details>
+<details>
 <summary>Delivery 1</summary>
 
 # 1. Introduction
