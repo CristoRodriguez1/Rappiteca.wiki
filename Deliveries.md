@@ -154,6 +154,7 @@ Stack: Django (Python) with MongoDB. The following requirements are derived from
 
 # 3. Video
 </details>https://youtu.be/NQEa0skPDaM
+
 ## Video Transcript — Rappiteca (Deliverable 1)
 
 **Duration:** ~6 minutes
