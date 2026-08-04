@@ -84,8 +84,8 @@ Priority follows MoSCoW: **Must**, **Should**, **Could**, **Won't**.
 | FR-02 | IF a user enters valid credentials (email/username and password) THEN THE Rappiteca system SHALL grant access to the user's account within 3 seconds. | Must |
 | FR-03 | IF an administrator enters valid credentials THEN THE Rappiteca system SHALL grant access to the admin dashboard within 3 seconds. | Must |
 | FR-04 | IF an administrator submits valid book information THEN THE Rappiteca system SHALL add the new book to the inventory within 3 seconds. | Must |
-| FR-05 | IF an administrator selects a book to delete THEN THE Rappiteca system SHALL remove the book from the inventory within 3 seconds. | Should |
-| FR-06 | IF an administrator modifies a book's information THEN THE Rappiteca system SHALL update the book's record within 3 seconds. | Should |
+| FR-05 | IF an administrator selects a book to delete THEN THE Rappiteca system SHALL remove the book from the inventory within 3 seconds. | Must|
+| FR-06 | IF an administrator modifies a book's information THEN THE Rappiteca system SHALL update the book's record within 3 seconds. | Must|
 | FR-07 | IF a user enters a search term (title, author, category, or ID) THEN THE Rappiteca system SHALL display matching book results within 3 seconds. | Must |
 | FR-08 | IF a user selects an available book and requests a loan THEN THE Rappiteca system SHALL register the loan and update the book's availability status within 3 seconds. | Must |
 
