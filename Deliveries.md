@@ -78,16 +78,45 @@ Priority follows MoSCoW: **Must**, **Should**, **Could**, **Won't**.
 
 ## 2.1. Functions
 
-| ID | Requirement (exact wording) | Priority |
+| ID | Requirement | Priority |
 |---|---|---|
-| FR-01 | IF a new user provides valid registration information THEN THE Rappiteca system SHALL create a new user account within 3 seconds.| Must |
+| FR-01 | IF a new user provides valid registration information THEN THE Rappiteca system SHALL create a new user account within 3 seconds. | Must |
 | FR-02 | IF a user enters valid credentials (email/username and password) THEN THE Rappiteca system SHALL grant access to the user's account within 3 seconds. | Must |
 | FR-03 | IF an administrator enters valid credentials THEN THE Rappiteca system SHALL grant access to the admin dashboard within 3 seconds. | Must |
 | FR-04 | IF an administrator submits valid book information THEN THE Rappiteca system SHALL add the new book to the inventory within 3 seconds. | Must |
-| FR-05 | IF an administrator selects a book to delete THEN THE Rappiteca system SHALL remove the book from the inventory within 3 seconds. | Must|
-| FR-06 | IF an administrator modifies a book's information THEN THE Rappiteca system SHALL update the book's record within 3 seconds. | Must|
+| FR-05 | IF an administrator selects a book to delete THEN THE Rappiteca system SHALL remove the book from the inventory within 3 seconds. | Must |
+| FR-06 | IF an administrator modifies a book's information THEN THE Rappiteca system SHALL update the book's record within 3 seconds. | Must |
 | FR-07 | IF a user enters a search term (title, author, category, or ID) THEN THE Rappiteca system SHALL display matching book results within 3 seconds. | Must |
 | FR-08 | IF a user selects an available book and requests a loan THEN THE Rappiteca system SHALL register the loan and update the book's availability status within 3 seconds. | Must |
+| FR-09 | IF a user views the catalog or a book's details THEN THE Rappiteca system SHALL display the book's real-time availability status (available, borrowed, or reserved) within 3 seconds. | Must |
+| FR-10 | IF a user selects a book from the catalog THEN THE Rappiteca system SHALL display the book's details (description, location, and copies available) within 3 seconds. | Must |
+| FR-11 | IF a user selects an active loan and confirms the return THEN THE Rappiteca system SHALL register the return and update the book's availability status within 3 seconds. | Must |
+| FR-12 | IF a user selects an active loan and requests a renewal THEN THE Rappiteca system SHALL extend the loan's due date within 3 seconds. | Must |
+| FR-13 | IF a user accesses their loan section THEN THE Rappiteca system SHALL display the list of active loans along with their due dates within 3 seconds. | Must |
+| FR-14 | IF a loan's due date is approaching THEN THE Rappiteca system SHALL send the user a reminder notification via email and/or in-app notification. | Must |
+| FR-15 | IF a user selects the logout option THEN THE Rappiteca system SHALL end the user's session within 3 seconds. | Must |
+| FR-16 | IF an administrator selects a book THEN THE Rappiteca system SHALL display the current borrower's information within 3 seconds. | Must |
+| FR-17 | IF a user selects a book with no available copies THEN THE Rappiteca system SHALL allow the user to place a reservation within 3 seconds. | Should |
+| FR-18 | IF a user selects an active reservation and confirms cancellation THEN THE Rappiteca system SHALL remove the reservation within 3 seconds. | Should |
+| FR-19 | IF a loan's due date has passed THEN THE Rappiteca system SHALL send the user an overdue alert via email and/or in-app notification. | Should |
+| FR-20 | IF a reserved book becomes available THEN THE Rappiteca system SHALL notify the user within 3 seconds of the status change. | Should |
+| FR-21 | IF a user accesses their profile section THEN THE Rappiteca system SHALL display the user's personal information within 3 seconds. | Should |
+| FR-22 | IF a user accesses their loan history section THEN THE Rappiteca system SHALL display the user's complete loan history within 3 seconds. | Should |
+| FR-23 | IF a loan becomes overdue THEN THE Rappiteca system SHALL automatically calculate the corresponding fine based on the number of overdue days. | Should |
+| FR-24 | IF a fine has been calculated for a user THEN THE Rappiteca system SHALL apply the fine to the user's account within 3 seconds. | Should |
+| FR-25 | IF a user or administrator accesses the fines section THEN THE Rappiteca system SHALL display the payment status of each fine within 3 seconds. | Should |
+| FR-26 | IF a fine is applied to a user's account THEN THE Rappiteca system SHALL notify the user via email and/or in-app notification. | Should |
+| FR-27 | IF a user performs a catalog search THEN THE Rappiteca system SHALL allow the user to filter and sort the results within 3 seconds. | Should |
+| FR-28 | IF an administrator selects a registered user THEN THE Rappiteca system SHALL display the user's profile information within 3 seconds. | Should |
+| FR-29 | IF an administrator modifies a user's profile information THEN THE Rappiteca system SHALL update the user's record within 3 seconds. | Should |
+| FR-30 | IF a user requests a password reset THEN THE Rappiteca system SHALL send a password recovery link to the user's registered email within 3 seconds. | Should |
+| FR-31 | IF an administrator requests the most-borrowed-books report THEN THE Rappiteca system SHALL generate and display the report within 5 seconds. | Should |
+| FR-32 | IF an administrator requests the overdue rates report THEN THE Rappiteca system SHALL generate and display the report within 5 seconds. | Should |
+| FR-33 | IF an administrator requests the most-active-users report THEN THE Rappiteca system SHALL generate and display the report within 5 seconds. | Could |
+| FR-34 | IF a user views a book's details THEN THE Rappiteca system SHALL display the book's cover image, when available, within 3 seconds. | Could |
+| FR-35 | IF an administrator performs an action on the system (e.g., inventory change, fine management) THEN THE Rappiteca system SHALL record the action in the audit log within 3 seconds. | Could |
+| FR-36 | IF multiple users reserve the same unavailable book THEN THE Rappiteca system SHALL manage a waitlist and notify users in order of reservation. | Could |
+| FR-37 | IF an administrator uploads a CSV/Excel file with book records THEN THE Rappiteca system SHALL import and add the valid records to the catalog within 30 seconds. | Won't |
 
 
 ## 2.2. Usability requirements
