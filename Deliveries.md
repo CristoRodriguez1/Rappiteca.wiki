@@ -153,7 +153,7 @@ Stack: Django (Python) with MongoDB. The following requirements are derived from
 | LDR-10 | `AuditLog` documents shall be retained for a minimum of 90 days, consistent with FR-36. |
 
 # 3. Video
-</details>https://youtu.be/NQEa0skPDaM
+https://youtu.be/NQEa0skPDaM
 
 ## Video Transcript — Rappiteca (Deliverable 1)
 
@@ -214,5 +214,4 @@ To make this vision real, we defined and prioritized our functional requirements
 These ten requirements form the core loop of Rappiteca: search, borrow, track, and return — with full visibility for both users and staff.
 
 Thanks for watching — this is Rappiteca.
-
----
+</details>
