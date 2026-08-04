@@ -81,45 +81,14 @@ Priority follows MoSCoW: **Must**, **Should**, **Could**, **Won't**.
 | ID | Requirement (exact wording) | Priority |
 |---|---|---|
 | FR-01 | IF a new user provides valid registration information THEN THE Rappiteca system SHALL create a new user account within 3 seconds.| Must |
-| FR-02 | THE system SHALL allow a user to log in using institutional email and password. | Must |
-| FR-03 | IF a user enters incorrect credentials during login THEN THE system SHALL display an authentication error message. | Must |
-| FR-04 | THE system SHALL allow an administrator to log in using administrator credentials. | Must |
-| FR-05 | THE system SHALL allow a user to log out. | Must |
-| FR-06 | THE system SHALL allow a user to recover access to their account through a password recovery process. | Should |
-| FR-07 | THE system SHALL allow a user to view their registered personal information. | Should |
-| FR-08 | THE system SHALL allow an administrator to register a new book in the inventory, including title, author, category, and ISBN. | Must |
-| FR-09 | THE system SHALL allow an administrator to remove a book from the inventory. | Must |
-| FR-10 | THE system SHALL allow an administrator to edit the information of an existing book. | Must |
-| FR-11 | THE system SHALL allow an administrator to import a book catalog from an external file. | Won't |
-| FR-12 | THE system SHALL allow a user to search for books by title, author, category, or ISBN. | Must |
-| FR-13 | THE system SHALL display each book's availability status (available, borrowed, or reserved) in real time. | Must |
-| FR-14 | THE system SHALL display a book's description, location, and number of available copies. | Must |
-| FR-15 | THE system SHALL provide the user with the ability to filter and sort search results. | Should |
-| FR-16 | THE system COULD display a book's cover image. | Could |
-| FR-17 | WHILE a book is available THE system SHALL allow a user to request a loan for that book. | Must |
-| FR-18 | THE system SHALL allow a user to register the return of a book without administrator involvement. | Must |
-| FR-19 | WHILE a loan is active THE system SHALL allow a user to renew that loan. | Must |
-| FR-20 | THE system SHALL display a user's active loans and corresponding due dates. | Must |
-| FR-21 | THE system SHALL allow an administrator to identify which user currently holds a given book. | Must |
-| FR-22 | WHILE a book is unavailable THE system SHALL allow a user to reserve that book. | Should |
-| FR-23 | WHILE a reservation is active THE system SHALL allow a user to cancel that reservation. | Should |
-| FR-24 | THE system SHALL display a user's loan history. | Should |
-| FR-25 | THE system COULD allow multiple users to register on a waitlist for a reserved book. | Could |
-| FR-26 | THE system SHALL notify a user before a loan's due date. | Must |
-| FR-27 | IF a loan becomes overdue THEN THE system SHALL notify the corresponding user. | Should |
-| FR-28 | AFTER a reserved book becomes available THE system SHALL notify the corresponding user. | Should |
-| FR-29 | AFTER a fine is applied to a user's account THE system SHALL notify that user. | Should |
-| FR-30 | IF a loan is overdue THEN THE system SHALL calculate a fine for that loan. | Should |
-| FR-31 | AFTER a fine is calculated THE system SHALL apply the fine to the corresponding user's account. | Should |
-| FR-32 | THE system SHALL display the payment status of a user's fines. | Should |
-| FR-33 | THE system SHALL allow an administrator to register the payment of a fine. | Should |
-| FR-34 | THE system SHALL allow an administrator to view a user's profile. | Should |
-| FR-35 | THE system SHALL allow an administrator to edit a user's profile. | Should |
-| FR-36 | AFTER an administrator performs an action THE system COULD log that action, recording the administrator, the action, and a timestamp. | Could |
-| FR-37 | THE system SHALL generate a report of the most borrowed books over a selectable date range. | Should |
-| FR-38 | THE system SHALL generate a report of the overdue loan rate over a selectable date range. | Should |
-| FR-39 | THE system COULD generate a report of the most active users over a selectable date range. | Could |
-| FR-40 | THE system SHALL allow an administrator to register the return of a book on behalf of a user. | Should |
+| FR-02 | IF a user enters valid credentials (email/username and password) THEN THE Rappiteca system SHALL grant access to the user's account within 3 seconds. | Must |
+| FR-03 | IF an administrator enters valid credentials THEN THE Rappiteca system SHALL grant access to the admin dashboard within 3 seconds. | Must |
+| FR-04 | IF an administrator submits valid book information THEN THE Rappiteca system SHALL add the new book to the inventory within 3 seconds. | Must |
+| FR-05 | IF an administrator selects a book to delete THEN THE Rappiteca system SHALL remove the book from the inventory within 3 seconds. | Should |
+| FR-06 | IF an administrator modifies a book's information THEN THE Rappiteca system SHALL update the book's record within 3 seconds. | Should |
+| FR-07 | IF a user enters a search term (title, author, category, or ID) THEN THE Rappiteca system SHALL display matching book results within 3 seconds. | Must |
+| FR-08 | IF a user selects an available book and requests a loan THEN THE Rappiteca system SHALL register the loan and update the book's availability status within 3 seconds. | Must |
+
 
 ## 2.2. Usability requirements
 
