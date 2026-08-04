@@ -1,4 +1,4 @@
-<details>
+![alt](url)<details>
 <summary>Delivery 1</summary>
 
 # 1. Introduction
@@ -153,4 +153,4 @@ Stack: Django (Python) with MongoDB. The following requirements are derived from
 | LDR-10 | `AuditLog` documents shall be retained for a minimum of 90 days, consistent with FR-36. |
 
 # 3. Video
-</details>
+</details>https://youtu.be/NQEa0skPDaM
