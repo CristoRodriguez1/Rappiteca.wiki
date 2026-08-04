@@ -11,7 +11,7 @@
 
 <summary>Weekly 2</summary>
 
-# Weekly 2
+# Weekly 2 - July 27th
 
 | Member | What did I do this week? | What problems did I have? | What will be done next week? |
 |---|---|---|---|
@@ -24,7 +24,7 @@
 
 <details>
 
-# Weekly 3
+# Weekly 3 - August 3rd
 
 <summary>Weekly 3</summary>
 
