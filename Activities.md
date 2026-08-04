@@ -40,4 +40,19 @@
 36. Waitlist management for reserved books C
 37. Bulk import of book catalog (CSV/Excel) W
 
+# Elevator Pitch
+Imagina llegar a la biblioteca después de caminar 20 minutos, solo para descubrir que el libro que necesitabas ya estaba prestado... y nadie te lo dijo.
+
+Hola, somos Cristobal Rodriguez, Emanuell Torres, Juan Camilo Rios y Carlos Manuel Ochoa, y estamos construyendo Rappiteca.
+
+Todos los días, estudiantes, docentes y personal bibliotecario enfrentan procesos lentos, manuales y basados en papel. Los usuarios no saben si un libro está disponible hasta que llegan físicamente al lugar, solicitar o renovar un préstamo implica llenar formularios o hacer fila, y los administradores pasan horas controlando inventario, fechas y multas a mano, con registros que muchas veces están desactualizados o simplemente son incorrectos.
+
+Ahí es donde entra Rappiteca. Rappiteca es una aplicación web que permite a los usuarios consultar la disponibilidad de libros en tiempo real, solicitar préstamos, renovar y reservar títulos, todo desde cualquier dispositivo y en cualquier momento. Los administradores obtienen un panel poderoso para gestionar el inventario, hacer seguimiento a los préstamos, controlar multas y generar reportes automáticamente.
+
+A diferencia de los sistemas bibliotecarios tradicionales, que dependen de procesos manuales y en papel, Rappiteca elimina las demoras, reduce el error humano y le da a todos, usuarios y administradores por igual, acceso instantáneo y confiable a la información de la biblioteca.
+
+Actualmente estamos en la fase de definición de requisitos, ya con nuestra visión de producto, grupo objetivo y alcance del MVP definidos, y estamos entrando a la etapa de desarrollo del Sprint 1.
+
+Rappiteca: llevando las bibliotecas a la era digital, un préstamo a la vez.
+
 
