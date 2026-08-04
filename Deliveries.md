@@ -80,7 +80,7 @@ Priority follows MoSCoW: **Must**, **Should**, **Could**, **Won't**.
 
 | ID | Requirement (exact wording) | Priority |
 |---|---|---|
-| FR-01 | THE system SHALL allow a user to register using name, institutional email, and password. | Must |
+| FR-01 | IF a new user provides valid registration information THEN THE Rappiteca system SHALL create a new user account within 3 seconds.| Must |
 | FR-02 | THE system SHALL allow a user to log in using institutional email and password. | Must |
 | FR-03 | IF a user enters incorrect credentials during login THEN THE system SHALL display an authentication error message. | Must |
 | FR-04 | THE system SHALL allow an administrator to log in using administrator credentials. | Must |
