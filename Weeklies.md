@@ -38,9 +38,24 @@
 </details>
 
 <details>
+
 # Weekly 4 - August 10th
 
 <summary>Weekly 4</summary>
+
+| Member| What did I do this week? | What problems did I have? | What will be done next week? |
+|---|---|---|---|
+| **Emanuell Torres Lopez** | This week, since I had already finished my assigned requirements, I provided help and guidance in the development of other requirements. | No major problems | Next week we will begin working on Sprint 2. |
+| **Juan Camilo Rios Rodriguez** |  |  |  |
+| **Cristobal Rodriguez Rojas** |  |  |  |
+| **Carlos Manuel Ochoa Cifuentes** |  |  | |
+</details>
+
+<details>
+
+# Weekly 5 - Date
+
+<summary>Weekly 5</summary>
 
 | Member| What did I do this week? | What problems did I have? | What will be done next week? |
 |---|---|---|---|
