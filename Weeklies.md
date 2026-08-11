@@ -35,6 +35,9 @@
 | **Cristobal Rodriguez Rojas** |This week I worked on functional requirements 3 and 8, and contributed to Deliverable 1, mostly the video section |I had some issues with GitHub's website performance, pages were loading slowly, and it would often get stuck thinking or refreshing for a long time, which slowed down my work. |Next week I will finish the pending requirements and make progress on Sprint 1. |
 | **Carlos Manuel Ochoa Cifuentes** | This week I worked on and advanced the assigned project requirements and contributed to the development of Deliverable 1 | I encountered some technical challenges with the integration and implementation details, but I am working on resolving them | Next week I will start requirement 7 and help with 3, 4, and 5 |
 
+</details>
+
+<details>
 # Weekly 4 - August 10th
 
 <summary>Weekly 4</summary>
@@ -45,5 +48,4 @@
 | **Juan Camilo Rios Rodriguez** |  |  |  |
 | **Cristobal Rodriguez Rojas** |  |  |  |
 | **Carlos Manuel Ochoa Cifuentes** |  |  | |
- 
 </details>
