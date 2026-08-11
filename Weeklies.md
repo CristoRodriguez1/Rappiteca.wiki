@@ -46,7 +46,7 @@
 | Member| What did I do this week? | What problems did I have? | What will be done next week? |
 |---|---|---|---|
 | **Emanuell Torres Lopez** | This week, since I had already finished my assigned requirements, I provided help and guidance in the development of other requirements. | No major problems | Next week we will begin working on Sprint 2. |
-| **Juan Camilo Rios Rodriguez** |  |  |  |
+| **Juan Camilo Rios Rodriguez** | Well, I was finally able to solve the issues related to the database, especially those involving the book data used by the search engine and the entire reservation management system, which was quite a challenge. I'm confident that I've found the most optimal solution given my current abilities. | Without any major issues. Once I had some ideas for the solution and ruled out the ones that were less suitable for the problem, everything went smoothly. | Next week, we will start working on Sprint 2 and distribute the corresponding workload. |
 | **Cristobal Rodriguez Rojas** |  |  |  |
 | **Carlos Manuel Ochoa Cifuentes** |  |  | |
 
