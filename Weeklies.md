@@ -54,9 +54,24 @@
 
 <details>
 
-# Weekly 5 - Date
+# Weekly 5 - August 17th
 
 <summary>Weekly 5</summary>
+
+| Member| What did I do this week? | What problems did I have? | What will be done next week? |
+|---|---|---|---|
+| **Emanuell Torres Lopez** | This week I made the corrections requested by the monitor regarding database authentication. I also added a README. | No issues. | Next week I will start working on my Sprint 2 requirements. |
+| **Juan Camilo Rios Rodriguez** |  |  |  |
+| **Cristobal Rodriguez Rojas** |  |  |  |
+| **Carlos Manuel Ochoa Cifuentes** |  |  | |
+
+</details>
+
+<details>
+
+# Weekly 6 - Date
+
+<summary>Weekly 6</summary>
 
 | Member| What did I do this week? | What problems did I have? | What will be done next week? |
 |---|---|---|---|
@@ -64,4 +79,5 @@
 | **Juan Camilo Rios Rodriguez** |  |  |  |
 | **Cristobal Rodriguez Rojas** |  |  |  |
 | **Carlos Manuel Ochoa Cifuentes** |  |  | |
+
 </details>
