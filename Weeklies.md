@@ -63,7 +63,7 @@
 | **Emanuell Torres Lopez** | This week I made the corrections requested by the monitor regarding database authentication. I also added a README. | No issues. | Next week I will start working on my Sprint 2 requirements. |
 | **Juan Camilo Rios Rodriguez** | This week i made the pertinent corrections regarding the app search tool also we already gave each of the team members their respective workloads for the sprint 2. | No mayor issues | I will began to work in the sprint 2 |
 | **Cristobal Rodriguez Rojas** |  |  |  |
-| **Carlos Manuel Ochoa Cifuentes** |  |  | |
+| **Carlos Manuel Ochoa Cifuentes** | This week I analyzed my assigned requirements to understand how they should be implemented and how they will integrate with the application | I had no problems this week | Next week I will start working on Sprint 2 |
 
 </details>
 
