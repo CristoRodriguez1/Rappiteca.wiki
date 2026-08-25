@@ -69,13 +69,13 @@
 
 <details>
 
-# Weekly 6 - Date
+# Weekly 6 - August 24th
 
 <summary>Weekly 6</summary>
 
 | Member| What did I do this week? | What problems did I have? | What will be done next week? |
 |---|---|---|---|
-| **Emanuell Torres Lopez** |  |  |  |
+| **Emanuell Torres Lopez** | This week we divided the requirements among the team, added them to the backlog, and defined the development roadmap. | No problems. | Next week I will start coding requirements 13 and 14. |
 | **Juan Camilo Rios Rodriguez** |  |  |  |
 | **Cristobal Rodriguez Rojas** |  |  |  |
 | **Carlos Manuel Ochoa Cifuentes** | This week, I reviewed and analyzed the requirements assigned to me for Sprint 2. I also continued learning about the concepts and tools needed to develop my assigned requirements and reviewed how they will fit into the application | I had no major problems this week | Next week, I will start implementing their functionality in the application |
