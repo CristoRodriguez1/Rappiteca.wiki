@@ -55,4 +55,8 @@ Actualmente estamos en la fase de definición de requisitos, ya con nuestra visi
 
 Rappiteca: llevando las bibliotecas a la era digital, un préstamo a la vez.
 
+# Diagrama de Componentes
+
+<img width="1280" height="960" alt="diagrama" src="https://github.com/user-attachments/assets/5e54b5b2-1db9-48b2-b11a-12b84b9a2958" />
+
 
