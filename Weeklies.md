@@ -77,7 +77,7 @@
 |---|---|---|---|
 | **Emanuell Torres Lopez** | This week we divided the requirements among the team, added them to the backlog, and defined the development roadmap. | No problems. | Next week I will start coding requirements 13 and 14. |
 | **Juan Camilo Rios Rodriguez** | This week, I started working on the part of my workload related to the project and Sprint 2. | There were some difficulties due to the fact that I was unable to attend the previous class and complete the workshop, but nothing that I couldn’t research afterward and understand with enough time. | Next week, I will start making the relevant commits to the GitHub repository. |
-| **Cristobal Rodriguez Rojas** |  |  |  |
+| **Cristobal Rodriguez Rojas** | This week, I reviewed and finalized my assigned requirements for Sprint 2. | No problems | Next week, I will start working on Deliverable 2. |
 | **Carlos Manuel Ochoa Cifuentes** | This week, I reviewed and analyzed the requirements assigned to me for Sprint 2. I also continued learning about the concepts and tools needed to develop my assigned requirements and reviewed how they will fit into the application | I had no major problems this week | Next week, I will start implementing their functionality in the application |
 
 </details>
@@ -93,6 +93,6 @@
 | **Emanuell Torres Lopez** |  |  |  |
 | **Juan Camilo Rios Rodriguez** | |  |  |
 | **Cristobal Rodriguez Rojas** |  |  |  |
-| **Carlos Manuel Ochoa Cifuentes** | This week, I reviewed and analyzed the requirements assigned to me for Sprint 2. I also continued learning about the concepts and tools needed to develop my assigned requirements and reviewed how they will fit into the application | I had no major problems this week | Next week, I will start implementing their functionality in the application |
+| **Carlos Manuel Ochoa Cifuentes** |  |
 
 </details>
