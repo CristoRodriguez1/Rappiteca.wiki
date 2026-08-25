@@ -59,4 +59,9 @@ Rappiteca: llevando las bibliotecas a la era digital, un préstamo a la vez.
 
 <img width="1280" height="960" alt="diagrama" src="https://github.com/user-attachments/assets/5e54b5b2-1db9-48b2-b11a-12b84b9a2958" />
 
+# Diagrama base de datos
+
+<img width="646" height="677" alt="diagramabasedatos" src="https://github.com/user-attachments/assets/b060b456-f885-4f40-8875-622c4151e4c5" />
+
+
 
