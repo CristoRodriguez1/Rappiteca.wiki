@@ -230,6 +230,19 @@ Thanks for watching — this is Rappiteca.
 
 ## 2. Mockups
 
+## 3. Repository
+
 ## 4. Video
+
+## 5. Project management
+
+### 5.1. Weekly Meetings
+[Weeklies](Weeklies)
+
+### 5.2. Sprint Retrospective
+
+### 5.3. Class Assignments
+
+### 5.4. Requirements (updated status, sprint, and responsible individuals)
 
 </details>
