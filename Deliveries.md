@@ -231,6 +231,7 @@ Thanks for watching — this is Rappiteca.
 ## 2. Mockups
 
 ## 3. Repository
+[Repository](https://github.com/CristoRodriguez1/Rappiteca)
 
 ## 4. Video
 
