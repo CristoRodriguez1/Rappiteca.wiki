@@ -213,3 +213,9 @@ These ten requirements form the core loop of Rappiteca: search, borrow, track, a
 
 Thanks for watching — this is Rappiteca.
 </details>
+
+<details>
+
+<summary>Delivery 2</summary>
+
+</details>
