@@ -84,7 +84,7 @@
 
 <details>
 
-# Weekly 7 - Date
+# Weekly 7 - August 31st
 
 <summary>Weekly 7</summary>
 
