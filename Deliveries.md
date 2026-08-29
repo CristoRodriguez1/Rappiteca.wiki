@@ -226,6 +226,10 @@ Thanks for watching — this is Rappiteca.
 
 ### 1.2. Component Diagram
 
+[Component Diagram Link](https://drive.google.com/file/d/1kTAeFYjvV3NHUCCoXC6ipA105r9R88xV/view?usp=sharing)
+<img width="1612" height="1057" alt="ComponentsDiagram drawio" src="https://github.com/user-attachments/assets/773b8793-b0df-4e48-b43c-d9ca05227d29" />
+
+
 ### 1.3. Data Model
 
 ## 2. Mockups
