@@ -242,7 +242,9 @@ Thanks for watching — this is Rappiteca.
 ### 5.2. Sprint Retrospective
 
 ### 5.3. Class Assignments
+[Activities](Activities)
 
-### 5.4. Requirements (updated status, sprint, and responsible individuals)
+### 5.4. Requirements
+[Backlog](https://github.com/users/CristoRodriguez1/projects/1)
 
 </details>
