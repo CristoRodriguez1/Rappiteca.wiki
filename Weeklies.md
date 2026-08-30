@@ -90,7 +90,7 @@
 
 | Member| What did I do this week? | What problems did I have? | What will be done next week? |
 |---|---|---|---|
-| **Emanuell Torres Lopez** |  |  |  |
+| **Emanuell Torres Lopez** | This week I worked on requirements 13 and 14, and also worked on Deliverable 2. | The only issue was that there was no way to test the notifications, so I had to create a custom command to verify they were working correctly. | Next week we will work on defining Sprint 3, adding it to the backlog, and assigning responsibilities. |
 | **Juan Camilo Rios Rodriguez** | |  |  |
 | **Cristobal Rodriguez Rojas** |  |  |  |
 | **Carlos Manuel Ochoa Cifuentes** |  |
