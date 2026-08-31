@@ -241,6 +241,7 @@ Thanks for watching — this is Rappiteca.
 
 ### 1.3. Data Model
 <img width="293" height="374" alt="DataModel" src="https://github.com/user-attachments/assets/0604bb26-77c5-46a0-a39d-c1e68864719f" />
+
 ## 2. Mockups
 
 ## 3. Repository
