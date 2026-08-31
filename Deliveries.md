@@ -227,6 +227,15 @@ Thanks for watching — this is Rappiteca.
 ### 1.2. Component Diagram
 
 [Component Diagram Link](https://drive.google.com/file/d/1kTAeFYjvV3NHUCCoXC6ipA105r9R88xV/view?usp=sharing)
+
+#### Modules Description:
+* accounts — Gestiona el registro, inicio de sesión y perfiles de usuarios y administradores.
+* catalog — Gestiona el inventario de libros: agregar, editar, eliminar y buscar títulos.
+* loans — Gestiona el ciclo de préstamos: solicitud, devolución, renovación y seguimiento.
+* reservations — Gestiona la reserva de libros no disponibles y su lista de espera.
+* fines — Calcula y gestiona las multas por préstamos vencidos.
+* reports — Genera reportes administrativos y estadísticas de uso del sistema.
+
 <img width="1612" height="1057" alt="ComponentsDiagram drawio" src="https://github.com/user-attachments/assets/773b8793-b0df-4e48-b43c-d9ca05227d29" />
 
 
