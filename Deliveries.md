@@ -226,7 +226,7 @@ Thanks for watching — this is Rappiteca.
 
 ### 1.2. Component Diagram
 
-[Component Diagram Link](https://drive.google.com/file/d/1GItgPzsIVndE7AU51-H_7_ibGVINcIDL/view?usp=sharing)
+[Component Diagram Link](https://drive.google.com/file/d/15HtDGjzuCQ1xBI4_9xPF5Eo00sz3VBzc/view?usp=sharing)
 
 #### Modules Description:
 * accounts — Manages user and administrator registration, login, and profiles.
@@ -236,8 +236,7 @@ Thanks for watching — this is Rappiteca.
 * fines — Calculates and manages fines for overdue loans.
 * reports — Generates administrative reports and system usage statistics.
 
-<img width="1631" height="1071" alt="ComponentsDiagram drawio" src="https://github.com/user-attachments/assets/5307e4de-1e16-4cb1-b65b-e110a95271fd" />
-
+<img width="1700" height="1100" alt="ComponentsDiagram drawio" src="https://github.com/user-attachments/assets/334a0673-14f6-4b2c-b6de-8e4f06544ba6" />
 
 ### 1.3. Data Model
 <img width="315" height="386" alt="DataModel" src="https://github.com/user-attachments/assets/49b973e4-4ff1-489e-b7ec-97255200f0e3" />
