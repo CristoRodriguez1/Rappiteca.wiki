@@ -251,6 +251,8 @@ Thanks for watching — this is Rappiteca.
 
 ## 4. Video
 
+https://youtu.be/vJh9DA-IDg4
+
 ## 5. Project management
 
 ### 5.1. Weekly Meetings
