@@ -246,6 +246,12 @@ Thanks for watching — this is Rappiteca.
 
 ## 2. Mockups
 
+<img width="959" height="448" alt="mocup1 " src="https://github.com/user-attachments/assets/76ba2c7b-6ea5-4fa6-ab38-5c3340a0d3f8" />
+<img width="364" height="373" alt="mocup 2" src="https://github.com/user-attachments/assets/a293e6d7-d5a7-44c4-92f8-101f9a93789a" />
+<img width="235" height="353" alt="mocup 3" src="https://github.com/user-attachments/assets/83ef6195-478e-4021-94bf-a582edee93a7" />
+
+
+
 ## 3. Repository
 [Repository](https://github.com/CristoRodriguez1/Rappiteca)
 
