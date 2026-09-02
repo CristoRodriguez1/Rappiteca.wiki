@@ -223,9 +223,8 @@ Thanks for watching — this is Rappiteca.
 ## 1. Architecture & Data
 
 ### 1.1. Deployment Diagram
-<img width="1392" height="355" alt="WhatsApp Image 2026-09-01 at 9 40 44 PM" src="https://github.com/user-attachments/assets/bd3d51eb-8e2e-47d8-ba7b-6595c0ba34d3" />
 
-
+<img width="1392" height="355" alt="WhatsApp Image 2026-09-01 at 9 40 42 PM" src="https://github.com/user-attachments/assets/e3f40f60-f5f6-442d-95f4-47f263950de8" />
 
 ### 1.2. Component Diagram
 
