@@ -108,7 +108,7 @@
 | **Emanuell Torres Lopez** |  |  |  |
 | **Juan Camilo Rios Rodriguez** | This week i worked on the final details about the code for the sprint 2 delivery and some documentation | There weren't major issues by my side | Next week, me and the team will start working on sprint 3 |
 | **Cristobal Rodriguez Rojas** | This week I worked on adjusting the final details for the Sprint 2 delivery. | A lot of the code was written in Spanish. | Next week, I will start working on Sprint 3. |
-| **Carlos Manuel Ochoa Cifuentes** |  |
+| **Carlos Manuel Ochoa Cifuentes** | This week, I continued working on FR-15 and FR-16, making the final adjustments and testing their functionality |  I had no major problems this week | Next week, I will finish the remaining details, complete the final tests, and prepare my requirements for the completion of Sprint 2 |
 
 </details>
 
