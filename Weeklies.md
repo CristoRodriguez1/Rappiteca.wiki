@@ -99,7 +99,7 @@
 
 <details>
 
-# Weekly 8 - Date
+# Weekly 8 - Date September 7th
 
 <summary>Weekly 8</summary>
 
@@ -107,7 +107,7 @@
 |---|---|---|---|
 | **Emanuell Torres Lopez** |  |  |  |
 | **Juan Camilo Rios Rodriguez** | |  |  |
-| **Cristobal Rodriguez Rojas** |  |  |  |
+| **Cristobal Rodriguez Rojas** | This week I worked on adjusting the final details for the Sprint 2 delivery. | A lot of the code was written in Spanish. | Next week, I will start working on Sprint 3. |
 | **Carlos Manuel Ochoa Cifuentes** |  |
 
 </details>
