@@ -126,3 +126,16 @@
 | **Carlos Manuel Ochoa Cifuentes** |  |
 
 </details>
+
+# Weekly 10 - Date
+
+<summary>Weekly 10</summary>
+
+| Member| What did I do this week? | What problems did I have? | What will be done next week? |
+|---|---|---|---|
+| **Emanuell Torres Lopez** |  |  |  |
+| **Juan Camilo Rios Rodriguez** | |  |  |
+| **Cristobal Rodriguez Rojas** |  |  |  |
+| **Carlos Manuel Ochoa Cifuentes** |  |
+
+</details>
