@@ -127,6 +127,7 @@
 
 </details>
 
+<details>
 # Weekly 10 - Date
 
 <summary>Weekly 10</summary>
