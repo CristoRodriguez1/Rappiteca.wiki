@@ -93,7 +93,7 @@
 | **Emanuell Torres Lopez** | This week I worked on requirements 13 and 14, and also worked on Deliverable 2. | The only issue was that there was no way to test the notifications, so I had to create a custom command to verify they were working correctly. | Next week we will work on defining Sprint 3, adding it to the backlog, and assigning responsibilities. |
 | **Juan Camilo Rios Rodriguez** | This week i finished the requirements 11 and 12 also i designed the deployment diagram and worked on the diliverable 2 along with the team| No major issues this time according to my testings everything went smoothly this time | Next week we will begin the workload distribution among the team members |
 | **Cristobal Rodriguez Rojas** | This week I worked on the data model, and the video and pitch for the delivery, and fixed some things in the code. | I had some time constraints this week due to a heavy workload from other courses | Next week, I will finish polishing the remaining details of Sprint 2. |
-| **Carlos Manuel Ochoa Cifuentes** |  |
+| **Carlos Manuel Ochoa Cifuentes** | This week, I started working on my assigned requirements for Sprint 2, FR-15 Logout and FR-16 Display borrowers information. I reviewed the existing code and began implementing the functionality needed for both requirements | I had no major problems this week | Next week, I will continue working on FR-15 and FR-16, focusing on completing their implementation and testing that everything works correctly |
 
 </details>
 
