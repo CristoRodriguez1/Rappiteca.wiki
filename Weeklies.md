@@ -105,7 +105,7 @@
 
 | Member| What did I do this week? | What problems did I have? | What will be done next week? |
 |---|---|---|---|
-| **Emanuell Torres Lopez** |  |  |  |
+| **Emanuell Torres Lopez** | This week I finished and adjusted the final details of Deliverable 2. | No issues. | Next week we will start defining roles for Sprint 3. |
 | **Juan Camilo Rios Rodriguez** | This week i worked on the final details about the code for the sprint 2 delivery and some documentation | There weren't major issues by my side | Next week, me and the team will start working on sprint 3 |
 | **Cristobal Rodriguez Rojas** | This week I worked on adjusting the final details for the Sprint 2 delivery. | A lot of the code was written in Spanish. | Next week, I will start working on Sprint 3. |
 | **Carlos Manuel Ochoa Cifuentes** | This week, I continued working, making the final adjustments and testing the functionality |  I had no major problems this week | Next week, I will prepare my requirements for the Sprint 3 |
