@@ -106,7 +106,7 @@
 | Member| What did I do this week? | What problems did I have? | What will be done next week? |
 |---|---|---|---|
 | **Emanuell Torres Lopez** |  |  |  |
-| **Juan Camilo Rios Rodriguez** | |  |  |
+| **Juan Camilo Rios Rodriguez** | This week i worked on the final details about the code for the sprint 2 delivery and some documentation | There weren't major issues by my side | Next week, me and the team will start working on sprint 3 |
 | **Cristobal Rodriguez Rojas** | This week I worked on adjusting the final details for the Sprint 2 delivery. | A lot of the code was written in Spanish. | Next week, I will start working on Sprint 3. |
 | **Carlos Manuel Ochoa Cifuentes** |  |
 
