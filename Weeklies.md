@@ -114,7 +114,7 @@
 
 <details>
 
-# Weekly 9 - Date
+# Weekly 9 - September 14th
 
 <summary>Weekly 9</summary>
 
@@ -131,6 +131,20 @@
 # Weekly 10 - Date
 
 <summary>Weekly 10</summary>
+
+| Member| What did I do this week? | What problems did I have? | What will be done next week? |
+|---|---|---|---|
+| **Emanuell Torres Lopez** |  |  |  |
+| **Juan Camilo Rios Rodriguez** | |  |  |
+| **Cristobal Rodriguez Rojas** |  |  |  |
+| **Carlos Manuel Ochoa Cifuentes** |  |
+
+</details>
+
+<details>
+# Weekly 11 - Date
+
+<summary>Weekly 11</summary>
 
 | Member| What did I do this week? | What problems did I have? | What will be done next week? |
 |---|---|---|---|
