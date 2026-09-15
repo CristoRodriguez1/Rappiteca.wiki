@@ -122,7 +122,7 @@
 |---|---|---|---|
 | **Emanuell Torres Lopez** |  |  |  |
 | **Juan Camilo Rios Rodriguez** | |  |  |
-| **Cristobal Rodriguez Rojas** |  |  |  |
+| **Cristobal Rodriguez Rojas** | This week I didn't make significant progress | No issues | Next week, I will work on the backlog and start on my assigned requirements. |
 | **Carlos Manuel Ochoa Cifuentes** |  |
 
 </details>
