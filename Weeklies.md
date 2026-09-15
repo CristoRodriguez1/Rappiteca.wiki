@@ -120,7 +120,7 @@
 
 | Member| What did I do this week? | What problems did I have? | What will be done next week? |
 |---|---|---|---|
-| **Emanuell Torres Lopez** |  |  |  |
+| **Emanuell Torres Lopez** | This week there wasn't much progress. We met with the monitors to discuss the app, its progress, and the vision. | No issues. | Next week we will start developing the backlog. |
 | **Juan Camilo Rios Rodriguez** | |  |  |
 | **Cristobal Rodriguez Rojas** | This week I didn't make significant progress | No issues | Next week, I will work on the backlog and start on my assigned requirements. |
 | **Carlos Manuel Ochoa Cifuentes** |  |
