@@ -137,7 +137,7 @@
 |---|---|---|---|
 | **Emanuell Torres Lopez** |  |  |  |
 | **Juan Camilo Rios Rodriguez** | |  |  |
-| **Cristobal Rodriguez Rojas** |  |  |  |
+| **Cristobal Rodriguez Rojas** | This week I organized the backlog with the Sprint 3 requirements. | No problems. | Next week, I will start working on my requirements and the delivery. |
 | **Carlos Manuel Ochoa Cifuentes** |  |
 
 </details>
