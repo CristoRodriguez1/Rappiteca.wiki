@@ -121,7 +121,7 @@
 | Member| What did I do this week? | What problems did I have? | What will be done next week? |
 |---|---|---|---|
 | **Emanuell Torres Lopez** | This week there wasn't much progress. We met with the monitors to discuss the app, its progress, and the vision. | No issues. | Next week we will start developing the backlog. |
-| **Juan Camilo Rios Rodriguez** | |  |  |
+| **Juan Camilo Rios Rodriguez** |This week there wasn't much progress as we just met the monitors regarding the app | No issues  | Next week the team will began to develop the backlock |
 | **Cristobal Rodriguez Rojas** | This week I didn't make significant progress | No issues | Next week, I will work on the backlog and start on my assigned requirements. |
 | **Carlos Manuel Ochoa Cifuentes** |  |
 
@@ -136,7 +136,7 @@
 | Member| What did I do this week? | What problems did I have? | What will be done next week? |
 |---|---|---|---|
 | **Emanuell Torres Lopez** |  |  |  |
-| **Juan Camilo Rios Rodriguez** | |  |  |
+| **Juan Camilo Rios Rodriguez** |This week we finally assign the workload for the next sprint | No issues  | Next week i will be starting to code my requeriments and work in the deliverable |
 | **Cristobal Rodriguez Rojas** | This week I organized the backlog with the Sprint 3 requirements. | No problems. | Next week, I will start working on my requirements and the delivery. |
 | **Carlos Manuel Ochoa Cifuentes** |  |
 
