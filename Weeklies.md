@@ -135,7 +135,7 @@
 
 | Member| What did I do this week? | What problems did I have? | What will be done next week? |
 |---|---|---|---|
-| **Emanuell Torres Lopez** |  |  |  |
+| **Emanuell Torres Lopez** | This week we organized the backlog. Personally, I assigned each requirement to its corresponding sprint, and we divided the tasks among the team. | No issues. | Next week I will start working on my requirements. |
 | **Juan Camilo Rios Rodriguez** |This week we finally assign the workload for the next sprint | No issues  | Next week i will be starting to code my requeriments and work in the deliverable |
 | **Cristobal Rodriguez Rojas** | This week I organized the backlog with the Sprint 3 requirements. | No problems. | Next week, I will start working on my requirements and the delivery. |
 | **Carlos Manuel Ochoa Cifuentes** | This week I started coding and implementing my requirements for the sprint | No issues | Next week, I will continue developing and testing my features |
@@ -143,9 +143,25 @@
 </details>
 
 <details>
+
 # Weekly 11 - Date
 
 <summary>Weekly 11</summary>
+
+| Member| What did I do this week? | What problems did I have? | What will be done next week? |
+|---|---|---|---|
+| **Emanuell Torres Lopez** |  |  |  |
+| **Juan Camilo Rios Rodriguez** | |  |  |
+| **Cristobal Rodriguez Rojas** |  |  |  |
+| **Carlos Manuel Ochoa Cifuentes** |  |
+
+</details>
+
+<details>
+
+# Weekly 12 - Date
+
+<summary>Weekly 12</summary>
 
 | Member| What did I do this week? | What problems did I have? | What will be done next week? |
 |---|---|---|---|
