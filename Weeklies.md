@@ -128,7 +128,8 @@
 </details>
 
 <details>
-# Weekly 10 - Date
+
+# Weekly 10 - Date September 21th
 
 <summary>Weekly 10</summary>
 
