@@ -150,7 +150,7 @@
 
 | Member| What did I do this week? | What problems did I have? | What will be done next week? |
 |---|---|---|---|
-| **Emanuell Torres Lopez** |  |  |  |
+| **Emanuell Torres Lopez** | This week I was out of the country representing the university in a competition, so I wasn't able to make progress on the code. | No issues. | Next week I will start working on requirement #19. |
 | **Juan Camilo Rios Rodriguez** | |  |  |
 | **Cristobal Rodriguez Rojas** |  |  |  |
 | **Carlos Manuel Ochoa Cifuentes** |  |
@@ -162,6 +162,21 @@
 # Weekly 12 - Date
 
 <summary>Weekly 12</summary>
+
+| Member| What did I do this week? | What problems did I have? | What will be done next week? |
+|---|---|---|---|
+| **Emanuell Torres Lopez** |  |  |  |
+| **Juan Camilo Rios Rodriguez** | |  |  |
+| **Cristobal Rodriguez Rojas** |  |  |  |
+| **Carlos Manuel Ochoa Cifuentes** |  |
+
+</details>
+
+<details>
+
+# Weekly 13 - Date
+
+<summary>Weekly 13</summary>
 
 | Member| What did I do this week? | What problems did I have? | What will be done next week? |
 |---|---|---|---|
