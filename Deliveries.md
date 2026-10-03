@@ -273,3 +273,10 @@ https://youtu.be/vJh9DA-IDg4
 [Backlog](https://github.com/users/CristoRodriguez1/projects/1)
 
 </details>
+
+<details>
+<summary>Delivery 1</summary>
+
+
+
+</details>
