@@ -302,14 +302,17 @@ https://youtu.be/vJh9DA-IDg4
 ## 2. Corporate Image
 
 ## 3. Repository
+[Repository](https://github.com/CristoRodriguez1/Rappiteca)
 
 ## 4. Video
 
 ## 5. Project Management
 
 ### 5.1. Backlog
+[Backlog](https://github.com/users/CristoRodriguez1/projects/1)
 
 ### 5.2. Weekly Meetings
+[Weeklies](Weeklies)
 
 ### 5.3. Retrospective
 
