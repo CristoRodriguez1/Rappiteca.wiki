@@ -285,6 +285,16 @@ https://youtu.be/vJh9DA-IDg4
 
 ### 1.2. Component Diagram
 
+#### Modules Description:
+* accounts — Manages user and administrator registration, login, and profiles.
+* catalog — Manages the book inventory: adding, editing, deleting, and searching titles.
+* loans — Manages the loan lifecycle: requesting, returning, renewing, and tracking loans.
+* reservations — Manages reservations for unavailable books and their waitlist.
+* fines — Calculates and manages fines for overdue loans.
+* reports — Generates administrative reports and system usage statistics.
+
+[Component Diagram Link](https://drive.google.com/file/d/15HtDGjzuCQ1xBI4_9xPF5Eo00sz3VBzc/view?usp=sharing)
+
 ### 1.3. Data Model
 
 ## 2. Corporate Image
