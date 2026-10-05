@@ -303,7 +303,9 @@ https://youtu.be/vJh9DA-IDg4
 
 ## 3. Repository
 [Repository](https://github.com/CristoRodriguez1/Rappiteca)
+
 [Readme](https://github.com/CristoRodriguez1/Rappiteca/blob/main/readme.md)
+
 [Requirements](https://github.com/CristoRodriguez1/Rappiteca/blob/main/requirements.txt)
 
 
