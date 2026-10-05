@@ -293,6 +293,8 @@ https://youtu.be/vJh9DA-IDg4
 * fines — Calculates and manages fines for overdue loans.
 * reports — Generates administrative reports and system usage statistics.
 
+<img width="1700" height="1100" alt="ComponentsDiagram drawio" src="https://github.com/user-attachments/assets/334a0673-14f6-4b2c-b6de-8e4f06544ba6" />
+
 [Component Diagram Link](https://drive.google.com/file/d/15HtDGjzuCQ1xBI4_9xPF5Eo00sz3VBzc/view?usp=sharing)
 
 ### 1.3. Data Model
