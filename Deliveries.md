@@ -323,6 +323,27 @@ https://youtu.be/vJh9DA-IDg4
 
 ### 5.3. Retrospective
 
-## 6. Sprint Review
+## 6. Sprint 3 Review:
+* Project — Rappiteca (Library Management System).
+
+#### Sprint Goal:
+* Improve the reservation experience (cancel and waiting queue), add alerts and user information, and implement the fines module.
+
+#### Completed Requirements:
+* FR-17 Reserve unavailable book (#30) — Users can join a waiting queue for books with no copies and see their position. When a copy is freed, it is automatically reserved for the first user in line, who is notified. Reservations not picked up within 48 hours expire and pass to the next user.
+* FR-18 Cancel reservation (#31) — Users can cancel their own reservation until the admin checks the book out. The copy returns to inventory or goes to the next user in the queue.
+* FR-19 Overdue loan alert (#32) — Users are notified when a loan is overdue.
+* FR-20 Reservation availability notification (#33) — Users are notified when a reserved book is ready for pickup.
+* FR-21 User profile display (#34) — Users can view their profile information.
+* FR-22 User loan history (#35) — Users can view their past loans.
+* FR-23 Automatic fine calculation (#36) — The system automatically calculates the fine for overdue loans.
+* FR-24 Apply fine to account (#37) — The calculated fine is applied to the user's account.
+
+#### Demo:
+* Reserve a book and cancel the reservation (FR-18).
+* With a book at 0 copies, two users join the queue (FR-17).
+* Cancel or return the held copy: the first user receives the reservation and a notification (FR-17, FR-20).
+* Show the profile, loan history and overdue alert (FR-19, FR-21, FR-22).
+* Show an overdue loan with its calculated fine applied to the account (FR-23, FR-24).
 
 </details>
