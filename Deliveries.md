@@ -333,6 +333,8 @@ https://youtu.be/vJh9DA-IDg4
 * Value for the final product — fewer blocked copies, a fair first-come first-served process for popular books, and less manual work for the librarian.
 * Result — 8 of 8 planned requirements completed (FR-17 to FR-24).
 
+https://youtu.be/kH-a2jAcHII
+
 ### 6.2 Demo of Functionality:
 * FR-17 Reserve unavailable book and FR-18 Cancel reservation — Juan Camilo Rios Rodriguez. A user cancels a reservation before the admin checks the book out. With a book at 0 copies, users join the waiting queue and see their position. When a copy is freed, the first user in the queue receives the reservation automatically.
 * FR-19 Overdue loan alert and FR-20 Reservation availability notification — Emanuell Torres Lopez. The user is notified when a loan is overdue and when a reserved book is ready for pickup.
