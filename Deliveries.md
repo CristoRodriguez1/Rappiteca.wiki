@@ -283,6 +283,7 @@ https://youtu.be/vJh9DA-IDg4
 
 ### 1.1. Deployment Diagram
 
+<img width="600" alt="Despligue" src="https://github.com/user-attachments/assets/d0435ac1-d73a-44d9-9aa4-518ed95c3553" />
 
 ### 1.2. Component Diagram
 
