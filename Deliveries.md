@@ -300,7 +300,6 @@ https://youtu.be/vJh9DA-IDg4
 ### 1.3. Data Model
 
 <img width="647" height="767" alt="WhatsApp Image 2026-10-12 at 4 54 16 PM" src="https://github.com/user-attachments/assets/ffffe1e1-3e27-480a-8f2c-aea6dfaab1de" />
-ta Model
 
 ## 2. Corporate Image
 
