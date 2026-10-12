@@ -325,27 +325,18 @@ https://youtu.be/vJh9DA-IDg4
 
 ### 5.3. Retrospective
 
-## 6. Sprint 3 Review:
-* Project — Rappiteca (Library Management System).
+## 6. Sprint Review
 
-#### Sprint Goal:
-* Improve the reservation experience (cancel and waiting queue), add alerts and user information, and implement the fines module.
+### 6.1 Pitch:
+* Presented by — Juan Camilo Rios Rodriguez.
+* Sprint 3 focused on making the reservation process more flexible and fair, and on keeping users informed. Users can now cancel a reservation they no longer want, join a waiting queue when a book has no copies, receive alerts about their loans and reservations, check their profile and loan history, and the system calculates and applies fines for overdue loans.
+* Value for the final product — fewer blocked copies, a fair first-come first-served process for popular books, and less manual work for the librarian.
+* Result — 8 of 8 planned requirements completed (FR-17 to FR-24).
 
-#### Completed Requirements:
-* FR-17 Reserve unavailable book (#30) — Users can join a waiting queue for books with no copies and see their position. When a copy is freed, it is automatically reserved for the first user in line, who is notified. Reservations not picked up within 48 hours expire and pass to the next user.
-* FR-18 Cancel reservation (#31) — Users can cancel their own reservation until the admin checks the book out. The copy returns to inventory or goes to the next user in the queue.
-* FR-19 Overdue loan alert (#32) — Users are notified when a loan is overdue.
-* FR-20 Reservation availability notification (#33) — Users are notified when a reserved book is ready for pickup.
-* FR-21 User profile display (#34) — Users can view their profile information.
-* FR-22 User loan history (#35) — Users can view their past loans.
-* FR-23 Automatic fine calculation (#36) — The system automatically calculates the fine for overdue loans.
-* FR-24 Apply fine to account (#37) — The calculated fine is applied to the user's account.
-
-#### Demo:
-* Reserve a book and cancel the reservation (FR-18).
-* With a book at 0 copies, two users join the queue (FR-17).
-* Cancel or return the held copy: the first user receives the reservation and a notification (FR-17, FR-20).
-* Show the profile, loan history and overdue alert (FR-19, FR-21, FR-22).
-* Show an overdue loan with its calculated fine applied to the account (FR-23, FR-24).
+### 6.2 Demo of Functionality:
+* FR-17 Reserve unavailable book and FR-18 Cancel reservation — Juan Camilo Rios Rodriguez. A user cancels a reservation before the admin checks the book out. With a book at 0 copies, users join the waiting queue and see their position. When a copy is freed, the first user in the queue receives the reservation automatically.
+* FR-19 Overdue loan alert and FR-20 Reservation availability notification — Emanuell Torres Lopez. The user is notified when a loan is overdue and when a reserved book is ready for pickup.
+* FR-21 User profile display and FR-22 User loan history — Cristobal Rodriguez Rojas. The user views their profile information and the list of their past loans.
+* FR-23 Automatic fine calculation and FR-24 Apply fine to account — Carlos Manuel Ochoa Cifuentes. An overdue loan generates a fine that is calculated automatically and applied to the user's account.
 
 </details>
