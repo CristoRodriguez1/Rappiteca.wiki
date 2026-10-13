@@ -159,7 +159,7 @@
 
 <details>
 
-# Weekly 12 - Date
+# Weekly 12 - October 12th
 
 <summary>Weekly 12</summary>
 
@@ -167,7 +167,7 @@
 |---|---|---|---|
 | **Emanuell Torres Lopez** |  |  |  |
 | **Juan Camilo Rios Rodriguez** | |  |  |
-| **Cristobal Rodriguez Rojas** |  |  |  |
+| **Cristobal Rodriguez Rojas** | This week I completed my 2 assigned requirements for Sprint 3 and finished the delivery, making sure everything was working correctly and ready to be submitted. | I ran into some minor issues with the database. | Next week, I will start organizing Sprint 4. |
 | **Carlos Manuel Ochoa Cifuentes** |  |
 
 </details>
