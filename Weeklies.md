@@ -151,7 +151,7 @@
 | Member| What did I do this week? | What problems did I have? | What will be done next week? |
 |---|---|---|---|
 | **Emanuell Torres Lopez** | This week I was out of the country representing the university in a competition, so I wasn't able to make progress on the code. | No issues. | Next week I will start working on requirement #19. |
-| **Juan Camilo Rios Rodriguez** | |  |  |
+| **Juan Camilo Rios Rodriguez** | This week i worked in my assigments when it comes to the requirements and also worked in the diagrams for the deliverable 3, also made the pitch for the sprint review | This time there weren't any issues  | For the next week i was planning on keep working on the developing |
 | **Cristobal Rodriguez Rojas** |  |  |  |
 | **Carlos Manuel Ochoa Cifuentes** | This week I continue coding and searching information about my requirements for the sprint | No issues | Next week, I will continue developing |
 
