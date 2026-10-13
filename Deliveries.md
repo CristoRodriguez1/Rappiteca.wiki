@@ -315,6 +315,8 @@ https://youtu.be/vJh9DA-IDg4
 
 ## 4. Video
 
+https://youtu.be/w9udcKbv8D4
+
 ## 5. Project Management
 
 ### 5.1. Backlog
