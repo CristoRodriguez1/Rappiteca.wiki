@@ -305,6 +305,65 @@ https://youtu.be/vJh9DA-IDg4
 
 ## 2. Corporate Image
 
+### 2.1. Logo
+
+<img width="480" alt="Rappiteca logo" src="https://raw.githubusercontent.com/wiki/CristoRodriguez1/Rappiteca/images/delivery3/rappiteca-logo.png" />
+
+The logo combines an **open book** (the library) with **speed lines** on its left side, which express the idea behind the name *Rappi + biblioteca*: getting library services quickly and from anywhere. The brass ribbon works as a bookmark and ties the icon to the accent color of the application. The wordmark uses **Fraunces**, the same serif typeface used for titles in the app, with "teca" highlighted in brass.
+
+Icon version (for favicon / small sizes):
+
+<img width="120" alt="Rappiteca icon" src="https://raw.githubusercontent.com/wiki/CristoRodriguez1/Rappiteca/images/delivery3/rappiteca-icon.png" />
+
+### 2.2. Slogan
+
+> **"Your library, one click away."**
+
+It summarizes the value proposition of Rappiteca: checking availability, borrowing, renewing and reserving books without paper forms or waiting in line.
+
+### 2.3. Color Palette
+
+<img width="900" alt="Rappiteca color palette" src="https://raw.githubusercontent.com/wiki/CristoRodriguez1/Rappiteca/images/delivery3/rappiteca-palette.png" />
+
+| Color | HEX | Use in the app |
+|---|---|---|
+| Ink | `#20262F` | Main text, titles, primary buttons |
+| Ink soft | `#565F6B` | Secondary text and subtitles |
+| Paper | `#F1EEE6` | Page background |
+| Paper raised | `#FFFFFF` | Cards, header and tables |
+| Brass | `#9A7B3C` | Accent: labels, dividers, highlights |
+| Brass deep | `#7C6129` | Accent hover state |
+| Line | `#D8D2C2` | Borders and separators |
+| Available | `#3C6B3A` | "Available" status badge |
+| Borrowed | `#9A4A32` | "Borrowed" / "Checked out" status badge |
+| Reserved | `#3A4C6B` | "Reserved" status badge |
+
+**Typography:** Fraunces (titles), Inter (body text), JetBrains Mono (labels and badges).
+
+The palette is defined as CSS variables in `catalog/static/catalog/css/style.css`, which keeps a consistent visual structure across all pages (US-01).
+
+### 2.4. Application Screenshots
+
+**Catalog search with real-time availability status**
+
+<img width="900" alt="Catalog search" src="https://raw.githubusercontent.com/wiki/CristoRodriguez1/Rappiteca/images/delivery3/app-home.png" />
+
+**Book details**
+
+<img width="900" alt="Book details" src="https://raw.githubusercontent.com/wiki/CristoRodriguez1/Rappiteca/images/delivery3/app-book-detail.png" />
+
+**User loans section**
+
+<img width="900" alt="User loans" src="https://raw.githubusercontent.com/wiki/CristoRodriguez1/Rappiteca/images/delivery3/app-user-loans.png" />
+
+**Administrator loan management**
+
+<img width="900" alt="Admin loans" src="https://raw.githubusercontent.com/wiki/CristoRodriguez1/Rappiteca/images/delivery3/app-admin-loans.png" />
+
+**Fines tab in the admin panel: overdue books with the fine applied to each user's account (FR-23 / FR-24)**
+
+<img width="900" alt="Fines tab" src="https://raw.githubusercontent.com/wiki/CristoRodriguez1/Rappiteca/images/delivery3/app-fines-tab.png" />
+
 ## 3. Repository
 [Repository](https://github.com/CristoRodriguez1/Rappiteca)
 
@@ -326,6 +385,25 @@ https://youtu.be/w9udcKbv8D4
 [Weeklies](Weeklies)
 
 ### 5.3. Retrospective
+
+#### What went well
+* We delivered the Sprint 3 requirements (FR-17 to FR-24): waitlist, reservation cancellation, overdue alerts, availability notifications, user profile, loan history, and fine calculation and application.
+* Most requirements were developed in their own branch and merged through a pull request, which kept `main` stable and made each change easy to review.
+* Most new requirements were delivered with automated tests, so we could check that new features did not break existing ones.
+* The visual style stayed consistent across pages thanks to the shared CSS variables.
+
+#### What could be improved
+* Communication and task assignment: in previous sprints we left coordination until the last minute, and the workload for this sprint was assigned late, which pushed most of the coding to the second half of the sprint.
+* Code consistency: part of the code is still written in Spanish and part in English, and some helper functions are duplicated across apps.
+* The documentation got out of sync with the code: the README and component diagram list `reservations` and `reports` modules that do not exist as separate apps yet.
+* Scheduled tasks (reminders, overdue alerts, fines) depend on management commands that have to be run manually; there is no scheduler configured.
+
+#### Action items for the next sprint
+* Assign requirements in the first days of the sprint and do a short mid-sprint check-in.
+* Agree on English as the only language for code (names, comments and messages).
+* Update the README and diagrams when a module is added or changed, in the same pull request.
+* Document how to run the periodic commands (`check_overdue_loans`, `send_loan_reminders`, `expire_reservations`, `calculate_fines`) and evaluate a scheduler.
+* Implement the remaining fine requirements (FR-25 payment status and FR-26 fine notifications) on top of the new `fines` app.
 
 ## 6. Sprint Review
 
