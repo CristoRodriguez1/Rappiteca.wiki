@@ -153,7 +153,7 @@
 | **Emanuell Torres Lopez** | This week I was out of the country representing the university in a competition, so I wasn't able to make progress on the code. | No issues. | Next week I will start working on requirement #19. |
 | **Juan Camilo Rios Rodriguez** | |  |  |
 | **Cristobal Rodriguez Rojas** |  |  |  |
-| **Carlos Manuel Ochoa Cifuentes** |  |
+| **Carlos Manuel Ochoa Cifuentes** | This week I worked on my Sprint 3 requirements, FR-23 Calculate fine and FR-24 Apply fine. I created the fines app with the Fine model, the logic that calculates the fine based on the number of overdue days (taking loan renewals into account) | I had to integrate the new module without changing the existing apps | Next week I will coordinate with the team the new requirements |
 
 </details>
 
