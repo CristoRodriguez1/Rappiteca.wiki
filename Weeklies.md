@@ -205,7 +205,7 @@
 <details>
 
 # Weekly 15 - November 2nd
-<summary>Weekly 14</summary>
+<summary>Weekly 15</summary>
 
 | Member| What did I do this week? | What problems did I have? | What will be done next week? |
 |---|---|---|---|
