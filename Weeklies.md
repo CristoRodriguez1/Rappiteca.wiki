@@ -159,13 +159,13 @@
 
 <details>
 
-# Weekly 12 - Date
+# Weekly 12 - October 12th
 
 <summary>Weekly 12</summary>
 
 | Member| What did I do this week? | What problems did I have? | What will be done next week? |
 |---|---|---|---|
-| **Emanuell Torres Lopez** |  |  |  |
+| **Emanuell Torres Lopez** | This week I worked on Deliverable 3. | No issues. | Next week we will work on defining the requirements for the final sprint. |
 | **Juan Camilo Rios Rodriguez** | |  |  |
 | **Cristobal Rodriguez Rojas** |  |  |  |
 | **Carlos Manuel Ochoa Cifuentes** |  |  |  |
@@ -174,9 +174,24 @@
 
 <details>
 
-# Weekly 13 - Date
+# Weekly 13 - October 19th
 
 <summary>Weekly 13</summary>
+
+| Member| What did I do this week? | What problems did I have? | What will be done next week? |
+|---|---|---|---|
+| **Emanuell Torres Lopez** | This week we worked on defining the requirements for Sprint 4. | No issues. | Next week we will work on the backlog. |
+| **Juan Camilo Rios Rodriguez** | |  |  |
+| **Cristobal Rodriguez Rojas** |  |  |  |
+| **Carlos Manuel Ochoa Cifuentes** |  |
+
+</details>
+
+<details>
+
+# Weekly 14 - October 26th
+
+<summary>Weekly 14</summary>
 
 | Member| What did I do this week? | What problems did I have? | What will be done next week? |
 |---|---|---|---|
@@ -189,8 +204,7 @@
 
 <details>
 
-# Weekly 14 - Date
-
+# Weekly 15 - November 2nd
 <summary>Weekly 14</summary>
 
 | Member| What did I do this week? | What problems did I have? | What will be done next week? |
