@@ -195,7 +195,7 @@
 
 | Member| What did I do this week? | What problems did I have? | What will be done next week? |
 |---|---|---|---|
-| **Emanuell Torres Lopez** |  |  |  |
+| **Emanuell Torres Lopez** | This week we added the requirements to the backlog and assigned all of them to the team members. | No issues. | Next week I will start development. |
 | **Juan Camilo Rios Rodriguez** | |  |  |
 | **Cristobal Rodriguez Rojas** | This week I worked on planning Sprint 4 and started working on my requirements. | No problems. | Next week, I will continue working on my requirement. |
 | **Carlos Manuel Ochoa Cifuentes** |  |
