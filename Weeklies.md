@@ -197,7 +197,7 @@
 |---|---|---|---|
 | **Emanuell Torres Lopez** |  |  |  |
 | **Juan Camilo Rios Rodriguez** | |  |  |
-| **Cristobal Rodriguez Rojas** |  |  |  |
+| **Cristobal Rodriguez Rojas** | This week I worked on planning Sprint 4 and started working on my requirements. | No problems. | Next week, I will continue working on my requirement. |
 | **Carlos Manuel Ochoa Cifuentes** |  |
 
 </details>
