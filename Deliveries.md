@@ -466,8 +466,10 @@ https://youtu.be/kH-a2jAcHII
 ## 7. Project Management
 
 ### 7.1. Backlog
+[Backlog](https://github.com/users/CristoRodriguez1/projects/1)
 
 ### 7.2. Weekly Meetings
+[Weeklies](Weeklies)
 
 ### 7.3. Retrospective
 
