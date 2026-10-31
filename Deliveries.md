@@ -422,3 +422,9 @@ https://youtu.be/kH-a2jAcHII
 * FR-23 Automatic fine calculation and FR-24 Apply fine to account — Carlos Manuel Ochoa Cifuentes. An overdue loan generates a fine that is calculated automatically and applied to the user's account.
 
 </details>
+
+<details>
+
+<summary>Delivery 4</summary>
+
+<details>
