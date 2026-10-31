@@ -427,4 +427,50 @@ https://youtu.be/kH-a2jAcHII
 
 <summary>Delivery 4</summary>
 
+# Deliverable 4
+
+## 1. Validation of Product Vision and Course Requirements
+
+### 1.1. Product Vision Board Validation
+
+### 1.2. Data Analytics Requirement Validation
+
+### 1.3. Project Requirements
+
+### 1.4. Deployment Validation
+
+## 2. System Design
+
+### 2.1. Deployment View
+
+### 2.2. Implementation View
+
+### 2.3. Data Model
+
+## 3. Usability Analysis
+
+## 4. Repository
+
+## 5. Executive Project Infographic
+
+## 6. Limitations and Future Work
+
+### Technical limitations
+
+### Functional limitations
+
+### Features that were planned but not completed
+
+### Future enhancements
+
+## 7. Project Management
+
+### 7.1. Backlog
+
+### 7.2. Weekly Meetings
+
+### 7.3. Retrospective
+
+## 8. Sprint Review
+
 <details>
