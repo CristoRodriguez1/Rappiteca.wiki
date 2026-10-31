@@ -471,6 +471,4 @@ https://youtu.be/kH-a2jAcHII
 
 ### 7.3. Retrospective
 
-## 8. Sprint Review
-
-<details>
+</details>
