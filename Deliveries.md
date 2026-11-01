@@ -432,7 +432,20 @@ https://youtu.be/kH-a2jAcHII
 ## 1. Validation of Product Vision and Course Requirements
 
 ### 1.1. Product Vision Board Validation
+<html>
+<body>
+<!--StartFragment-->
+Element | Initial Definition | Achievement Level | Evidence
+-- | -- | -- | --
+Vision | A web application for educational institutions, students, faculty, and library staff that allows users to check book availability, request loans, and manage returns in real time, while giving administrators an efficient way to control inventory, due dates, and fines, eliminating slow, error-prone manual processes. | Achieved | The catalog shows each book's real-time status (FR-09) and users reserve, renew, and return books without paper forms (FR-08, FR-11, FR-12). Administrators manage inventory, loans, and fines from one admin panel with the tabs Loans, Inventory, Book borrowers, Fines, and Users.
+Target group | Library users: people who need to check, request, renew, or reserve books without in-person procedures or paper forms. Administrators: staff who manage the inventory, record loans and returns, track due dates and fines, and generate reports. | Achieved | The system has two roles (stu and adm, FR-01 to FR-03). Users get a public catalog that needs no account, plus My loans, Profile, and Notifications. Administrators get the admin panel with role-based access control on every admin page.
+Needs | Users: check availability in real time without visiting the library; request, renew, and reserve from any device; receive automatic notifications for due dates and reservations. Administrators: control inventory with up-to-date records; register loans and returns without paper; generate reports on overdue items and catalog usage. | Mostly achieved | Real-time availability and book details (FR-09, FR-10). Loans, renewals, reservations, and the waitlist (FR-08, FR-12, FR-17, FR-18). The responsive interface works on desktop and mobile. In-app notifications for due dates, overdue loans, available books, and fines (FR-14, FR-19, FR-20, FR-26). Inventory and loan control (FR-04 to FR-06, FR-11, FR-16). Partial: the administrative reports (FR-31, FR-32) are part of Sprint 4; the most-active-users report was not developed (see section 6). Email notifications only print to the console in the development environment.
+Product | User registration, login, and role-based access; password recovery; profile management; search; real-time status; book details; loans, renewals, and reservations; active loans and history; reminders and alerts; inventory control; loan traceability; fine management; reports; user management. | Mostly achieved | 31 of the 37 requirements defined in Deliverable 1 were developed (see section 1.3); the two Sprint 4 reports (FR-31, FR-32) are in progress. The ones not developed are password recovery, editing a user's profile by an administrator, the most-active-users report, and bulk catalog import. Bulk import was classified as Won't from the start.
+Business Goals | Reduce operating costs by eliminating manual, paper-based processes; increase user satisfaction with an agile self-service experience; increase loan and reservation volume by removing friction; ensure scalability to implement the solution across multiple institutions. | Partially achieved | The full loan cycle is digital: reserve → pick up → renew → return → fine. Fines are calculated and applied automatically (FR-23, FR-24), and admin actions are recorded in an audit log (FR-30), which removes manual record-keeping. Self-service is achieved: a user can search, reserve, and renew without staff help. Pending: these goals have not yet been measured with real data (cost, volume, satisfaction), and multi-institution scalability is not supported yet. The system uses SQLite and serves a single institution (see section 6).
 
+<!--EndFragment-->
+</body>
+</html>
 ### 1.2. Data Analytics Requirement Validation
 
 ### 1.3. Project Requirements
