@@ -495,9 +495,15 @@ https://youtu.be/kH-a2jAcHII
 
 ### 2.1. Deployment View
 
+<img width="2640" height="1860" alt="image" src="https://github.com/user-attachments/assets/05f5a406-1e28-4bc3-a44e-51c172c283c3" />
+
+
 ### 2.2. Implementation View
 
 ### 2.3. Data Model
+
+<img width="2640" height="2140" alt="image" src="https://github.com/user-attachments/assets/5f41030b-1eb1-4bea-8c19-45e615719131" />
+
 
 ## 3. Usability Analysis
 
