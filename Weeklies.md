@@ -209,7 +209,7 @@
 
 | Member| What did I do this week? | What problems did I have? | What will be done next week? |
 |---|---|---|---|
-| **Emanuell Torres Lopez** |  |  |  |
+| **Emanuell Torres Lopez** | This week I completed requirements 25 and 26. As a team, we also worked on Deliverable 4. | No issues. | Next week we will present the project. |
 | **Juan Camilo Rios Rodriguez** | |  |  |
 | **Cristobal Rodriguez Rojas** |  |  |  |
 | **Carlos Manuel Ochoa Cifuentes** |  |
