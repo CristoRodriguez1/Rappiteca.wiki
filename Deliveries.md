@@ -514,12 +514,33 @@ https://youtu.be/kH-a2jAcHII
 ## 6. Limitations and Future Work
 
 ### Technical limitations
+* **SQLite database:** fine for one library, but it does not scale to heavy concurrent use.
+* **Custom authentication:** it does not use `django.contrib.auth`, so features such as password reset are not built in.
+* **Scheduled tasks:** reminders, overdue checks and fines only run if cron is configured on the server.
+* **Development settings:** `DEBUG` is on and emails go to the console; production needs a secure configuration.
 
 ### Functional limitations
+* **Payments are not processed online:** the system records the status of a fine (pending, payment requested, paid), but an administrator confirms the payment manually.
+* **Notifications are mainly in-app:** email works only if SMTP is configured; there are no push or SMS notifications.
+* **One library and one site:** there is no support for several branches or institutions, or for one title with copies in different locations.
+* **Fixed loan rules:** the 14-day period, the maximum of 2 renewals, and the daily fine rate are the same for all users; there are no different policies per user type (student, faculty, staff).
+* **Analytics limited to administrative reports:** there is no dashboard with historical trends or data export.
 
 ### Features that were planned but not completed
+* **FR-29 Admin can edit a user's profile:** FR-28 (viewing the profile) was prioritized; editing requires validating email uniqueness and role changes, and did not fit in the last sprint.
+* **FR-30 Password recovery:** it depends on a real SMTP server and secure tokens. Since the custom authentication does not use `django.contrib.auth`, the built-in reset flow cannot be reused.
+* **FR-33 Most-active-users report:** priority *Could*; the more valuable reports (FR-31 and FR-32) were done first.
+* **FR-37 Bulk catalog import (CSV/Excel):** classified as *Won't* from Deliverable 1.
 
 ### Future enhancements
+* **Analytics dashboard:** charts of loans per month, overdue rates by category, most-requested books with waitlists, and data export to CSV. This would help the library decide which titles to buy and how to adjust its loan policies.
+* **Online fine payments** through a payment gateway, with automatic confirmation.
+* **Migration to `django.contrib.auth` and PostgreSQL**, enabling password recovery, granular permissions, and scaling to several institutions (multi-tenant).
+* **Email and push notifications** with per-user preferences.
+* **Barcode or QR code scanning** at pickup and return, to reduce errors at the counter.
+* **Recommendations** based on loan history ("users who borrowed this book also borrowed…").
+* **Configurable loan policies** per user type, without changing code.
+
 
 ## 7. Project Management
 
