@@ -491,6 +491,39 @@ https://youtu.be/kH-a2jAcHII
 
 ### 1.4. Deployment Validation
 
+**Deployment URL:** [http://44.207.103.196](http://44.207.103.196)
+
+**Admin panel:** [http://44.207.103.196/admin/](http://44.207.103.196/admin/)
+
+#### Deployment summary
+
+| Component | Detail |
+|---|---|
+| Cloud provider | Amazon Web Services (AWS) |
+| Server | EC2 instance, Ubuntu Server 24.04 LTS |
+| Public address | Elastic IP (fixed address, persists across instance restarts) |
+| Containerization | Docker + Docker Compose |
+| Application server | Gunicorn 23.0.0 |
+| Static files | WhiteNoise 6.8.2 |
+| Framework | Django 6.0.7, Python 3.13 |
+| Database | SQLite |
+| Network | Security Group with HTTP (port 80) and SSH (port 22) open |
+
+The application runs inside a Docker container defined by the `Dockerfile` and `docker-compose.yml` in the repository. On every start, the container automatically applies database migrations, collects static files, and launches Gunicorn. The container is configured with `restart: unless-stopped`, so the application starts again by itself when the instance is rebooted.
+
+#### Screenshot of the deployed application
+
+<img width="1919" height="900" alt="image" src="https://github.com/user-attachments/assets/698f3444-7e70-4932-882d-6f3b61fcf9c0" />
+
+#### Deployment limitations
+
+- **No HTTPS:** the application is served over HTTP only, since there is no domain name or SSL certificate. Browsers may show a "not secure" warning.
+- **SQLite database:** SQLite is simple and requires no extra setup, but it is not suited for many concurrent users. A production system would use PostgreSQL or MySQL.
+- **Emails are not actually sent:** the email backend is set to the console, so notifications (due date reminders, overdue alerts, fine notices) are printed in the server logs instead of being delivered by email. In-app notifications work normally.
+- **Single instance:** the application runs on one server without load balancing or automatic recovery, so a failure of the instance means downtime.
+- **Simplified security configuration:** `ALLOWED_HOSTS` accepts any host and the secret key is defined in `docker-compose.yml`. This is acceptable for an academic project but should be handled with a domain, environment secrets, and stricter settings in a real deployment.
+- **Media files served by Django:** uploaded book covers are served by the application itself, not by a dedicated file server or storage service such as Amazon S3.
+
 ## 2. System Design
 
 ### 2.1. Deployment View
