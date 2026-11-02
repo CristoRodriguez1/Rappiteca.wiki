@@ -500,6 +500,18 @@ https://youtu.be/kH-a2jAcHII
 
 ### 2.2. Implementation View
 
+#### Modules Description:
+* accounts — Manages user and administrator registration, login, and profiles.
+* catalog — Manages the book inventory: adding, editing, deleting, and searching titles.
+* loans — Manages the loan lifecycle: requesting, returning, renewing, and tracking loans.
+* reservations — Manages reservations for unavailable books and their waitlist.
+* fines — Calculates and manages fines for overdue loans.
+* reports — Generates administrative reports and system usage statistics.
+
+<img width="1631" height="1172" alt="ComponentsDiagram drawio" src="https://github.com/user-attachments/assets/62aa7820-4570-4f1b-a25d-31a816e37896" />
+
+[Component Diagram Link](https://drive.google.com/file/d/15HtDGjzuCQ1xBI4_9xPF5Eo00sz3VBzc/view?usp=sharing)
+
 ### 2.3. Data Model
 
 <img width="2640" height="2140" alt="image" src="https://github.com/user-attachments/assets/5f41030b-1eb1-4bea-8c19-45e615719131" />
