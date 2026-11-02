@@ -553,8 +553,61 @@ The application runs inside a Docker container defined by the `Dockerfile` and `
 ## 3. Usability Analysis
 
 ## 4. Repository
+[Repository](https://github.com/CristoRodriguez1/Rappiteca)
+
+[Readme](https://github.com/CristoRodriguez1/Rappiteca/blob/main/readme.md)
+
+[Requirements](https://github.com/CristoRodriguez1/Rappiteca/blob/main/requirements.txt)
+
+[Dockerfile](https://github.com/CristoRodriguez1/Rappiteca/blob/main/Dockerfile) · [docker-compose.yml](https://github.com/CristoRodriguez1/Rappiteca/blob/main/docker-compose.yml)
+
+[Issues (one per requirement)](https://github.com/CristoRodriguez1/Rappiteca/issues) · [Pull requests](https://github.com/CristoRodriguez1/Rappiteca/pulls?q=is%3Apr)
+
+#### Repository structure
+
+| Folder | Content |
+|---|---|
+| `Rappiteca/` | Project settings, root URLs and WSGI entry point. |
+| `accounts/` | Sign-up, login, logout, profiles, in-app notifications and the admin user list (FR-01 to FR-03, FR-15, FR-21, FR-28). |
+| `catalog/` | Books, inventory, catalog search and filters, book details, availability alerts and the admin audit log (FR-04 to FR-10, FR-16, FR-27, FR-34, FR-35). |
+| `loans/` | Reservations, waiting queue, pickups, returns, renewals, loan history and the reminder commands (FR-08, FR-11 to FR-14, FR-17 to FR-20, FR-22, FR-36). |
+| `fines/` | Fine calculation, fines applied to the user's account and payment status and fine notifications (FR-23 to FR-26). |
+| `reports/` | Admin reports: most borrowed books and overdue and fines report (FR-31, FR-32). |
+| `Dockerfile`, `docker-compose.yml` | Container used for the AWS deployment (Gunicorn + WhiteNoise). |
+
+#### Workflow
+
+* Each requirement has a GitHub issue with its sprint label and the team member assigned.
+* Each requirement is developed in its own branch (`feature/...`) and merged into `main` through a pull request.
+* Each app keeps its own templates, static files and automated tests (`python manage.py test` runs them all).
+* The database (`db.sqlite3`) is not versioned. Every environment creates it with `migrate`, and the example data is loaded with management commands.
+
+#### Run the project
+
+```bash
+git clone https://github.com/CristoRodriguez1/Rappiteca.git
+cd Rappiteca
+docker compose up -d --build          # or: pip install -r requirements.txt && python manage.py migrate && python manage.py runserver
+```
+
+#### Load example data (for the demo)
+
+```bash
+python manage.py seed_demo            # catalog with available, reserved and borrowed books
+python manage.py seed_fines_demo      # overdue loans with fines (FR-23 / FR-24)
+python manage.py seed_reports_demo    # loan history for the Reports tab (FR-31 / FR-32)
+```
+
+With Docker, the same commands run inside the container: `docker compose exec web python manage.py seed_reports_demo`. All three commands can be run more than once without duplicating data.
+
+
 
 ## 5. Executive Project Infographic
+The infographic summarizes the problem, the solution, the four sprints, the results (33 of 37 requirements delivered, automated tests and the AWS deployment), the technology used and the next steps.
+
+<img width="1400" alt="Rappiteca executive project infographic" src="https://raw.githubusercontent.com/wiki/CristoRodriguez1/Rappiteca/images/delivery4/executive-infographic.png" />
+
+
 
 ## 6. Limitations and Future Work
 
@@ -596,7 +649,50 @@ The application runs inside a Docker container defined by the `Dockerfile` and `
 [Weeklies](Weeklies)
 
 ### 7.3. Retrospective
+Retrospective of Sprint 4 and of the project as a whole.
+
+#### What went well
+* We delivered the Sprint 4 requirements: fine payment status and notifications (FR-25, FR-26), catalog filters (FR-27), user information for the admin (FR-28), the book pop-up with cover (FR-34), the admin audit log (FR-35) and the admin reports (FR-31, FR-32).
+* The application is deployed on AWS (EC2 + Docker Compose) and the container applies migrations and collects static files on every start, so updating the server is just `git pull` and `docker compose up -d --build`.
+* Over the four sprints we kept the same way of working: one issue per requirement, one branch per feature and a pull request to merge into `main`.
+* The admin panel grew in a consistent way: every new feature was added as a new tab (Loans, Inventory, Book borrowers, Fines, Users, Reports) with the same visual style.
+* Most features have automated tests, which let us add new apps (such as `fines` and `reports`) without breaking the existing ones.
+
+#### What could be improved
+* **Requirement numbering:** the IDs used in the Sprint 4 backlog issues (for example, *FR-29 Book pop-up*, *FR-30 Admin log*) do not match the IDs defined in Deliverable 1 (FR-29 *edit user profile*, FR-30 *password recovery*), which caused confusion when filling in the requirements table.
+* **Demo data:** once `db.sqlite3` was removed from version control, the data that each member created locally no longer appeared on the server. We needed seed commands to show each feature during the presentation.
+* **Planning:** the deployment and the last features were finished near the end of the sprint, which left little time for testing on the server.
+* **Configuration and documentation:** the secret key is written in `docker-compose.yml`, and the README still describes a `reservations` app that is part of `loans`.
+* **Scheduled tasks:** reminders, overdue alerts and fines still depend on management commands, with no scheduler on the server.
+
+#### Lessons learned and actions for future projects
+* Keep a single source of truth for requirement IDs and use the same ID in the issue, the branch, the pull request and the wiki.
+* Write a seed command for every feature together with the feature itself, so it can be shown on any environment.
+* Deploy early (from the first sprint) and update the server after each merged pull request, instead of at the end.
+* Move secrets to environment variables and set up HTTPS and PostgreSQL before real use.
+* Update the README and diagrams in the same pull request that changes a module.
+
+
 
 ## 8. Pitch
+* Presented by — Carlos Manuel Ochoa Cifuentes.
+
+**1. Problem (≈30 s).** In many schools and universities, borrowing a book still means going to the library, filling in a paper form and hoping the book is there. Staff track due dates and fines in notebooks or spreadsheets, so mistakes and lost books are common.
+
+**2. Solution (≈45 s).** Rappiteca is a web library system. Users search the catalog, see in real time if a book is available, reserve it, renew it and follow their loans and fines from any device. If the book is taken, they join a waiting queue and are notified when it is their turn. Administrators manage the inventory, confirm pickups and returns, handle fines and every admin action is recorded in an audit log.
+
+**3. Results (≈30 s).** In four sprints we delivered 33 of the 37 requirements defined at the start, the full loan cycle runs without paper, fines are calculated and applied automatically, and the application is deployed on AWS with Docker.
+
+**4. Data for decisions (≈30 s).** In the last sprint we added the Reports tab: the library can see which books are borrowed the most (overall and by category) and what share of loans comes back late, together with how much of the fines has been collected. This helps decide which titles to buy more copies of and where loan policies need adjusting.
+
+**5. Close (≈15 s).** Rappiteca turns a slow, paper-based process into a self-service experience for users and a single control panel for the library. Next steps: PostgreSQL, HTTPS, password recovery and online fine payments.
+
+**Demo of the reports (FR-31 / FR-32)**
+
+<img width="900" alt="Most borrowed books report" src="https://raw.githubusercontent.com/wiki/CristoRodriguez1/Rappiteca/images/delivery4/app-report-most-borrowed.png" />
+
+<img width="900" alt="Overdue and fines report" src="https://raw.githubusercontent.com/wiki/CristoRodriguez1/Rappiteca/images/delivery4/app-report-overdue-fines.png" />
+
+
 
 </details>
