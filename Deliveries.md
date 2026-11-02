@@ -510,7 +510,7 @@ https://youtu.be/kH-a2jAcHII
 
 <img width="1631" height="1172" alt="ComponentsDiagram drawio" src="https://github.com/user-attachments/assets/62aa7820-4570-4f1b-a25d-31a816e37896" />
 
-[Component Diagram Link](https://drive.google.com/file/d/15HtDGjzuCQ1xBI4_9xPF5Eo00sz3VBzc/view?usp=sharing)
+[Component Diagram Link](https://drive.google.com/file/d/1ioeV7F6R0a-fE_W9YN9yu-RF_2rJVZ7Z/view?usp=sharing)
 
 ### 2.3. Data Model
 
