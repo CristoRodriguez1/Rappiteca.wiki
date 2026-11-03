@@ -211,7 +211,7 @@
 |---|---|---|---|
 | **Emanuell Torres Lopez** | This week I completed requirements 25 and 26. As a team, we also worked on Deliverable 4. | No issues. | Next week we will present the project. |
 | **Juan Camilo Rios Rodriguez** | |  |  |
-| **Cristobal Rodriguez Rojas** |  |  |  |
+| **Cristobal Rodriguez Rojas** | This week I worked on adjusting the final details for the Sprint 4 delivery. | No issues | --- |
 | **Carlos Manuel Ochoa Cifuentes** |  |
 
 </details>
