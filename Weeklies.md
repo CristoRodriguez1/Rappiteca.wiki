@@ -166,7 +166,7 @@
 | Member| What did I do this week? | What problems did I have? | What will be done next week? |
 |---|---|---|---|
 | **Emanuell Torres Lopez** | This week I worked on Deliverable 3. | No issues. | Next week we will work on defining the requirements for the final sprint. |
-| **Juan Camilo Rios Rodriguez** | |  |  |
+| **Juan Camilo Rios Rodriguez** | This week there wasn't much work to do since my part was already done | No issues | Next week we will be defining the workload for the last sprint |
 | **Cristobal Rodriguez Rojas** |  |  |  |
 | **Carlos Manuel Ochoa Cifuentes** |  |  |  |
 
@@ -181,7 +181,7 @@
 | Member| What did I do this week? | What problems did I have? | What will be done next week? |
 |---|---|---|---|
 | **Emanuell Torres Lopez** | This week we worked on defining the requirements for Sprint 4. | No issues. | Next week we will work on the backlog. |
-| **Juan Camilo Rios Rodriguez** | |  |  |
+| **Juan Camilo Rios Rodriguez** | This week we defined the last requirements for sprint 4 | There weren't any issues at all | Next week i will be working on my part of the sprint 4 |
 | **Cristobal Rodriguez Rojas** |  |  |  |
 | **Carlos Manuel Ochoa Cifuentes** |  |
 
@@ -196,7 +196,7 @@
 | Member| What did I do this week? | What problems did I have? | What will be done next week? |
 |---|---|---|---|
 | **Emanuell Torres Lopez** | This week we added the requirements to the backlog and assigned all of them to the team members. | No issues. | Next week I will start development. |
-| **Juan Camilo Rios Rodriguez** | |  |  |
+| **Juan Camilo Rios Rodriguez** | This week we finally distributed the workload for sprint 4 and began to work on my own requirements | No issues | Next week i will be running the general testing of the website |
 | **Cristobal Rodriguez Rojas** | This week I worked on planning Sprint 4 and started working on my requirements. | No problems. | Next week, I will continue working on my requirement. |
 | **Carlos Manuel Ochoa Cifuentes** |  |
 
@@ -210,7 +210,7 @@
 | Member| What did I do this week? | What problems did I have? | What will be done next week? |
 |---|---|---|---|
 | **Emanuell Torres Lopez** | This week I completed requirements 25 and 26. As a team, we also worked on Deliverable 4. | No issues. | Next week we will present the project. |
-| **Juan Camilo Rios Rodriguez** | |  |  |
+| **Juan Camilo Rios Rodriguez** | This week i finished my requirements, the testing, and the final details for the last delivery | A few issues when it came to configuration of the security groups of the website nothing major | We will present the project finally, thanks for everything and my team to working along with me |
 | **Cristobal Rodriguez Rojas** | This week I worked on adjusting the final details for the Sprint 4 delivery. | No issues | --- |
 | **Carlos Manuel Ochoa Cifuentes** |  |
 
