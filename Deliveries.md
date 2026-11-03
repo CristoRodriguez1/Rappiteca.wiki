@@ -564,6 +564,16 @@ The application runs inside a Docker container defined by the `Dockerfile` and `
 
 ## 3. Usability Analysis
 
+Participants understood the main flows without difficulty. The main difficulty observed was for users who are not familiar with technical English. Additional minor issues were identified by the team during integration testing and code review.
+
+| Usability Issue | Severity (High / Medium / Low) | Improvement implemented |
+|---|---|---|
+| Interface text is in English, which is harder for users without technical English | Medium | Short, plain-language labels are used (Available, Borrowed, Reserved); full Spanish translation is planned as a next step |
+| Returning a book is a two-step process (user requests, administrator confirms), so users may think the return is already complete | Low | A confirmation dialog explains that the administrator will confirm the return, and the loan shows a "Return requested" badge until then |
+| After reserving a book, the confirmation message does not state that the reservation must be picked up within 48 hours | Low | Book location is stored and shown to the user, and waitlist notifications state the 48-hour pickup window; adding it to the direct reservation message is planned |
+| Fine amounts are shown with "$" and no currency or thousands separator, which can be hard to read | Low | Each fine shows its daily rate next to the amount (for example "$1000 / day"), so users can see how it was calculated; currency formatting is planned |
+| Page addresses mix Spanish and English (for example /libro/ and /mis-prestamos/ next to English screen text) | Low | Screen text uses consistent English labels; unifying the URL language is planned together with the translation |
+
 ## 4. Repository
 [Repository](https://github.com/CristoRodriguez1/Rappiteca)
 
