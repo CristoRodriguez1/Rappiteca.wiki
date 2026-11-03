@@ -442,8 +442,20 @@ https://youtu.be/kH-a2jAcHII
 | **Business Goals** | Reduce operating costs by eliminating manual, paper-based processes; increase user satisfaction with an agile self-service experience; increase loan and reservation volume by removing friction; ensure scalability to implement the solution across multiple institutions. | **Partially achieved** | The full loan cycle is digital: reserve → pick up → renew → return → fine. Fines are calculated and applied automatically (FR-23, FR-24), and admin actions are recorded in an audit log (FR-30), which removes manual record-keeping. Self-service is achieved: a user can search, reserve, and renew without staff help. **Pending:** these goals have not yet been measured with real data (cost, volume, satisfaction), and multi-institution scalability is not supported yet. The system uses SQLite and serves a single institution (see section 6). |
 
 
+## 1.2. Data Analytics Requirement Validation
 
-### 1.2. Data Analytics Requirement Validation
+Rappiteca incorporates descriptive data analytics over its operational data (books, loans, reservations, fines and users). Aggregated queries (`Sum`, `Count`, filters and sorting) turn this data into summaries shown to administrators and users, helping them track overdue loans, outstanding fines, book availability and user activity. Scheduled commands (`send_loan_reminders`, `check_overdue_loans`, `calculate_fines`) use the same data to trigger proactive alerts.
+
+| Analytics Feature | Data Used | Insight Generated | Decision Supported |
+|---|---|---|---|
+| Admin fines panel (totals) | Fine amount, status, days overdue | Total pending vs. awaiting-confirmation fine amounts | Which payments to confirm and collect first |
+| Fines summary per user | Fine amount and status per user | Pending, requested and paid totals per user | User decides what to pay; admin follows up on debtors |
+| User directory with activity (FR-28) | Loans and fines per user | Active loans per user; loan and fine summary | Identify users with overdue loans or debt to contact |
+| Borrowers per book (FR-16) | Loans, book copies | Who holds each title and available/total copies | Follow up on returns; decide whether to add copies |
+| Catalog filters and sorting (FR-27) | Category, available copies | Which titles/categories have no copies available | Which categories to restock |
+| Loan history (FR-22) | User's loans by status | Total loans vs. returned loans | User reviews borrowing habits before reserving or renewing |
+| Due-date and overdue alerts | Pickup date, renewals, due date | Loans due in 7 days, 3 days, today, or overdue | Send reminders; apply fines |
+
 
 ### 1.3. Project Requirements
 
